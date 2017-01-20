@@ -1,1 +1,1 @@
-Welcome to the Ohjelmistosuunnittelu ja testaus -wikisivulle!
+Tervetuloa Mintun Ohjelmistosuunnittelu ja testaus -wikisivulle!
