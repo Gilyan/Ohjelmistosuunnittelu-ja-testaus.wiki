@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * Gilyan / minttu
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
