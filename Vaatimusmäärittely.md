@@ -48,6 +48,13 @@ TÄNNE TEKSTIÄ
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti 
+* opiskelijat, jotka tekevät opinnäytetyötään
+** dfdsf
+* opettajat, jotka ohjaavat opinnäytetyön etenemistä
+* toimeksiantajat, jotka ovat tilanneet opinnäytetyön opiskelijalta
+* epämääräiset henkilöitymät, jotka yrittävät jotenkin tuoda palvelun alas / hyötyä siitä 
+
 Alla olevista linkeistä pääsee tutustumaan viiteen eri profiilikuvaukseen, jotka on luotu tätä tapausta varten.
 
 * [Profiili 1 - Tiina Tunnollinen](Profiili 1) 
