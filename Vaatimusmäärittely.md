@@ -50,7 +50,7 @@ TÄNNE TEKSTIÄ
 
 TÄNNE TEKSTIÄ
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/Sidosrym%C3%A4t.png)
 
 ## Asiakaspolku (Customer Journey)
 
