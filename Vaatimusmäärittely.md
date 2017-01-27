@@ -58,7 +58,7 @@ TÄNNE TEKSTIÄ
 
 Seuraavassa on kuvattu opiskelijan palvelupolku:
 
-![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/oppilaan_upolku.JPG)
+![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/oppilaan_polku.JPG)
 
 Seuraavassa on kuvattu opettajan palvelupolku:
 
