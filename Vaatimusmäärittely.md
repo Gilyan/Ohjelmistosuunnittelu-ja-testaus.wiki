@@ -32,7 +32,7 @@ Sovelluksen tulisi voida
 * vastaanottaa ja välittää oikeille ihmisille kommentteja sekä opinnäytetyön korjattuja versioita
 * laskea saatujen arvioiden mukaan opinnäytetyön painotettu keskiarvo
 
-Tämän lisäksi sovellukseen olisi hyvä kehittää suojausmenetelmiä mahdollisten väärinkäyttöyrityksien ehkäisemiseksi.
+Tämän lisäksi sovellukseen olisi hyvä kehittää suojausmenetelmiä mahdollisten väärinkäyttöyrityksien estämiseksi.
 
 ### Vaatimusmäärittelytyön tilaaja
 
