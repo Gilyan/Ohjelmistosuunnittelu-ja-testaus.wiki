@@ -6,7 +6,7 @@ Lassi Lusmu on 23 vuotias tradenomiopiskelija. Lassia nukuttaa. Lassi oli eilen 
 
 ### Sidosryhmä:
 
-Opiskelija
+Potentiaalinen opinnäytetyön tekijä
 
 ### Välineet:
 
