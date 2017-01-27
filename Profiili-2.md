@@ -2,7 +2,7 @@
 
 ![](http://thepatter.org/wp-content/uploads/2011/12/Lazy-student.jpg)
 
-Tiina on 25 vuotias insinööriopiskelija. Tiina on suorittanut kaikki kurssit ajallaan hyvin arvosanoin ja on juuri lopettelemassa työharjoitteluaan. Tämän jälkeen Tiinalla olisi enää tehtävänä opinnäytetyö, aihekin on jo saatu työharjoittelun kautta. Tiina on ahkera ja huolellinen ja joskus hän ehkä stressaa koulusta liikaa. Stressin purkamiseen auttaa lenkillä käyminen ja kotona kissan kanssa rentoutuminen.
+Lassia nukuttaa. Lassi oli eilen juhlimassa kavereiden kanssa ja ilta venähti pikkutunneille asti, mutta hauskaa oli! Koe olisi heti aamulla, mutta kyllähän sitä uusintaankin pääsee. Kursseja on jäänyt aika paljon suorittamatta ja kohta Kela varmaan alkaa ahdistelemaan opintotukien suhteen. Vähän harmittaa mutta kun on kuitenkin niin paljon parempaakin tekemistä kuin homehtua jossain koulussa.
 
 ### Sidosryhmä:
 
@@ -10,4 +10,4 @@ Opiskelija
 
 ### Välineet:
 
-Työpaikalta saatu läppäri, kotona oma tietokone, koulun välineistö
+Kotona oma tietokone, koulun välineistö.
