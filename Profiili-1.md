@@ -6,7 +6,7 @@ Tiina on 25 vuotias insinööriopiskelija. Tiina on suorittanut kaikki kurssit a
 
 ### Sidosryhmä:
 
-Opiskelija
+Potentiaalinen opinnäytetyön tekijä
 
 ### Välineet:
 
