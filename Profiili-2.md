@@ -1,23 +1,13 @@
-# Profiili 2
+# Lassi Lusmu
 
-Keksi näitä lisää!
+![](http://www.clipartkid.com/images/282/in-a-bid-to-receive-high-grades-there-are-many-ambitious-students-who-Dp5FBd-clipart.jpg)
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+Tiina on 25 vuotias insinööriopiskelija. Tiina on suorittanut kaikki kurssit ajallaan hyvin arvosanoin ja on juuri lopettelemassa työharjoitteluaan. Tämän jälkeen Tiinalla olisi enää tehtävänä opinnäytetyö, aihekin on jo saatu työharjoittelun kautta. Tiina on ahkera ja huolellinen ja joskus hän ehkä stressaa koulusta liikaa. Stressin purkamiseen auttaa lenkillä käyminen ja kotona kissan kanssa rentoutuminen.
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+### Sidosryhmä:
 
-  * Arvo: Uskalikot, vaikuttajat
+Opiskelija
 
+### Välineet:
 
-### Ryhmä/segmentti:
-
-Mahdollinen asiakas
-
-### Välineet ja vehkeet:
-
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Työpaikalta saatu läppäri, kotona oma tietokone, koulun välineistö
