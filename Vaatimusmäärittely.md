@@ -14,7 +14,7 @@
 * [Julkaisun suunnitelma](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#julkaisun-suunnitelma)
 * [Palvelun/ohjelmiston arkkitehtuuri](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelunohjelmiston-arkkitehtuuri)
 * [Testaus ja laadunvarmistus](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#testauksen-vaatimukset-testing-requirements)
-* [Lähteet]()
+* [Lähteet](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#dokumentit-standardit-ja-l%C3%A4hteet)
 
 ## Johdatus
 
