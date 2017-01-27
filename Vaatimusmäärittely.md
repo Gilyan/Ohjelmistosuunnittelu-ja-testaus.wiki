@@ -40,6 +40,8 @@ TÄNNE TEKSTIÄ
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+Alla olevista linkeistä pääsee tutustumaan viiteen eri profiilikuvaukseen, jotka on luotu tätä tapausta varten.
+
 * [Profiili 1 - Tiina Tunnollinen](Profiili 1) 
 * [Profiili 2 - Lassi Lusmu](Profiili 2)
 * [Profiili 3 - Tapani Työnantaja](Profiili 3)
