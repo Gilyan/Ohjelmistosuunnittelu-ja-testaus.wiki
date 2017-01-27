@@ -58,7 +58,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Profiili 1
+* [Profiili 1](Profiili 1)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
