@@ -1,8 +1,6 @@
-# Profiili 4
+# Olavi Opettaja
 
-Keksi näitä lisää!
-
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+![](http://www.slate.com/content/dam/slate/articles/life/education/2014/08/140820_EDU_GilderoyLockhart.jpg.CROP.promo-mediumlarge.jpg)
 
   * Mr Who
   * Who on 28 vuotias tradenomi. 
