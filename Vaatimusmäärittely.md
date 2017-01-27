@@ -58,11 +58,11 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-* [Profiili 1](Profiili 1 - Tiina Tunnollinen) 
-* [Profiili 2](Profiili 2 - Lassi Lusmu)
-* [Profiili 3](Profiili 3 - Tapani Työnantaja)
-* [Profiili 4](Profiili 4 - Olavi Opettaja )
-* [Profiili 5](Profiili 5 - Harri Huijari)
+* [Profiili 1 - Tiina Tunnollinen](Profiili 1) 
+* [Profiili 2 - Lassi Lusmu](Profiili 2)
+* [Profiili 3 - Tapani Työnantaja](Profiili 3)
+* [Profiili 4 - Olavi Opettaja](Profiili 4)
+* [Profiili 5 - Harri Huijari](Profiili 5)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
