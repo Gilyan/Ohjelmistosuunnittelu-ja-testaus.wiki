@@ -56,9 +56,9 @@ TÄNNE TEKSTIÄ
 
 ## Asiakaspolku (Customer Journey)
 
-TÄNNE TEKSTIÄ
+Seuraavassa on kuvattu opiskelijan palvelupolku:
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+Seuraavassa on kuvattu opettajan palvelupolku:
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
