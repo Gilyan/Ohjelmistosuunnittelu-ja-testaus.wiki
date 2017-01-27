@@ -1,15 +1,9 @@
 # Tiina Tunnollinen
 
-Keksi näitä lisää!
-
 ![](https://evaa1990.files.wordpress.com/2011/07/good_student-2.jpg)
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+Tiina on 25 vuotias insinööriopiskelija. Tiina on suorittanut kaikki kurssit ajallaan hyvin arvosanoin ja on juuri lopettelemassa työharjoitteluaan. Tämän jälkeen Tiinalla olisi enää tehtävänä opinnäytetyö, aihekin on jo saatu työharjoittelun kautta. Tiina on ahkera ja huolellinen ja joskus hän ehkä stressaa koulusta liikaa. Stressin purkamiseen auttaa lenkillä käyminen ja kotona kissan kanssa rentoutuminen.
+
 
   * Arvo: Uskalikot, vaikuttajat
 
