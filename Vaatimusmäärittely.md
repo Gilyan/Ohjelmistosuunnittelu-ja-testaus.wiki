@@ -50,7 +50,7 @@ TÄNNE TEKSTIÄ
 
 Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti 
 * opiskelijat, jotka tekevät opinnäytetyötään
-** dfdsf
+..*  rt
 * opettajat, jotka ohjaavat opinnäytetyön etenemistä
 * toimeksiantajat, jotka ovat tilanneet opinnäytetyön opiskelijalta
 * epämääräiset henkilöitymät, jotka yrittävät jotenkin tuoda palvelun alas / hyötyä siitä 
