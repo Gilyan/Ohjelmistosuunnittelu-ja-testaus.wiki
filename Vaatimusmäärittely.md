@@ -58,9 +58,11 @@ TÄNNE TEKSTIÄ
 
 Seuraavassa on kuvattu opiskelijan palvelupolku:
 
+![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/oppilaan_palvelupolku.JPG)
+
 Seuraavassa on kuvattu opettajan palvelupolku:
 
-![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/opettajan palvelupolku.JPG)
+![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/opettajan_palvelupolku.JPG)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
