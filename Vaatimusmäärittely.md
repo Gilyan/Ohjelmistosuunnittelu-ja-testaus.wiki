@@ -32,7 +32,7 @@ Karo Saharinen
 
 ### Vaatimusmäärittelyn toimittaja
 
-TÄNNE TEKSTIÄ
+minä
 
 ## Asiakastarina
 
