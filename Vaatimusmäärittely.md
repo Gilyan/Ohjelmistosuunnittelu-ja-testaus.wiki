@@ -12,7 +12,7 @@
 * [Palvelu MockUp](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Julkaisun suunnitelma](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#julkaisun-suunnitelma)
-* [Palvelun/ohjelmiston arkkitehtuuri]()
+* [Palvelun/ohjelmiston arkkitehtuuri](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelunohjelmiston-arkkitehtuuri)
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
