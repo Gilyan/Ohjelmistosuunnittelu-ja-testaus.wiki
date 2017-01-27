@@ -28,7 +28,7 @@ TÄNNE TEKSTIÄ
 
 ### Vaatimusmäärittelytyön tilaaja
 
-TÄNNE TEKSTIÄ
+Karo Saharinen 
 
 ### Vaatimusmäärittelyn toimittaja
 
