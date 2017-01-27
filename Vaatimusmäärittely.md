@@ -60,6 +60,8 @@ Seuraavassa on kuvattu opiskelijan palvelupolku:
 
 Seuraavassa on kuvattu opettajan palvelupolku:
 
+![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/opettajan palvelupolku.JPG)
+
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
