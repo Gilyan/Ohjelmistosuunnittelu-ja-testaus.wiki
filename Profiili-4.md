@@ -2,20 +2,12 @@
 
 ![](http://www.slate.com/content/dam/slate/articles/life/education/2014/08/140820_EDU_GilderoyLockhart.jpg.CROP.promo-mediumlarge.jpg)
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+Olavi Opettaja on 42 vuotias tietotekniikan opettaja, joka on ollut talossa jo 13 vuotta. Hän tykkää kertoa tarinoita vanhoista opiskelijoistaan ja mitä heille on tapahtunut. Olavi pitää ahkerasti yhteyttä menestyneisiin opiskelijoihin, sillä sitä kautta hän saa alan uusinta tietoa sekä saa samalla suositeltua nykyisiä opiskelijoita potentiaaliselle työnantajalle. Olavi tykkää verkostoitumisesta ja päivittää ahkerasti sosiaalista mediaa.
 
-  * Arvo: Uskalikot, vaikuttajat
+### Sidosryhmä:
 
+Mahdollinen opinnäytetyön ohjaaja
 
-### Ryhmä/segmentti:
+### Välineet:
 
-Mahdollinen asiakas
-
-### Välineet ja vehkeet:
-
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Kotona ajan tasalla oleva tietokone ja paljon viihde-elektroniikkaa. Töissä hyvät välineet koulun kautta ja työläppäri ja työpuhelin.
