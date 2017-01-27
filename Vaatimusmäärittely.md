@@ -50,18 +50,14 @@ TÄNNE TEKSTIÄ
 
 Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti 
 * opiskelijat, jotka tekevät opinnäytetyötään
-  *  rt
+  *  [Profiili 1 - Tiina Tunnollinen](Profiili 1) 
+  * [Profiili 2 - Lassi Lusmu](Profiili 2)
 * opettajat, jotka ohjaavat opinnäytetyön etenemistä
+  * [Profiili 4 - Olavi Opettaja](Profiili 4)
 * toimeksiantajat, jotka ovat tilanneet opinnäytetyön opiskelijalta
+  * [Profiili 3 - Tapani Työnantaja](Profiili 3)
 * epämääräiset henkilöitymät, jotka yrittävät jotenkin tuoda palvelun alas / hyötyä siitä 
-
-Alla olevista linkeistä pääsee tutustumaan viiteen eri profiilikuvaukseen, jotka on luotu tätä tapausta varten.
-
-* [Profiili 1 - Tiina Tunnollinen](Profiili 1) 
-* [Profiili 2 - Lassi Lusmu](Profiili 2)
-* [Profiili 3 - Tapani Työnantaja](Profiili 3)
-* [Profiili 4 - Olavi Opettaja](Profiili 4)
-* [Profiili 5 - Harri Huijari](Profiili 5)
+  * [Profiili 5 - Harri Huijari](Profiili 5)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
