@@ -1,23 +1,15 @@
-# Profiili 3
+# Tapani Työnantaja
 
 Keksi näitä lisää!
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+![](https://alrazblog.files.wordpress.com/2013/11/206ff-david-brent-bmp.jpg)
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+Tapani Työnantaja on 45 vuotias verkkosivukehittäjä, joka pisti oman firman pystyyn jo 15 vuotta sitten. Hän on ollut monessa mukana ja alaisia löytyy jo parikymmentä. Tapani on mielellään ammattikorkeakoulujen kanssa yhteistyössä, sillä hän tietää että saa sitä kautta valita ns. parhaat päältä. Tapani arvostaa ahkeruutta ja omatoimisuutta ja kuuntelee työntekijöiden ideoita avoimesti.
 
-  * Arvo: Uskalikot, vaikuttajat
+### Sidosryhmä:
 
+Mahdollinen opinnäytetyön toimeksiantaja
 
-### Ryhmä/segmentti:
+### Välineet:
 
-Mahdollinen asiakas
-
-### Välineet ja vehkeet:
-
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Kotona laajasti tietotekniikkaa, haluaa pysyä ajan tasalla ja välineistö sen mukaista. Töissä hyvät välineet työntekijöille.
