@@ -1,8 +1,8 @@
-# Profiili 1
+# Tiina Tunnollinen
 
 Keksi näitä lisää!
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+![](https://evaa1990.files.wordpress.com/2011/07/good_student-2.jpg)
 
   * Mr Who
   * Who on 28 vuotias tradenomi. 
