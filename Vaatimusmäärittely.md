@@ -1,5 +1,3 @@
-# Vaatimusmäärittely
-
 ## Sisällysluettelo
 
 * [Asiakastarina](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakastarina)
