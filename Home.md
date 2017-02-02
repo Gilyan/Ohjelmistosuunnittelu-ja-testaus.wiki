@@ -1,10 +1,6 @@
-TTOS0100 Kurssin harjoitustyö HT0
+# XXXX-palvelun vaatimusmäärittely
 
 Tämä on harjoitustyön etusivu
-
-
-
-# XXXX-palvelun vaatimusmäärittely
 
 
 ![](http://www.royalcanin.ca/~/media/Royal-Canin-Canada/Product-Categories/cat-adult-landing-hero.ashx)
