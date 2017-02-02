@@ -69,7 +69,7 @@ Seuraavassa on kuvattu opiskelijan palvelupolku:
 
 ![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opiskelijan_palvelupolku.JPG)
 
-Seuraavassa on kuvattu opettajan palvelupolku:
+Seuraavassa on kuvattu 1. ohjaajan palvelupolku:
 
 ![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opettajan_palvelupolku.JPG)
 
