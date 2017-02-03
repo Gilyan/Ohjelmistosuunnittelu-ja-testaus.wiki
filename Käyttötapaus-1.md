@@ -1,4 +1,4 @@
-1. ohjaaja merkkaa opinnäytetyön arviointikelpoiseksi arviointityökalussa.
+Kun opinnäytetyö alkaa olemaan valmis 1. ohjaaja merkkaa opinnäytetyön arviointikelpoiseksi arviointityökalussa.
 
 Arviointityökalu lähettää sähköpostilla opinnäytetyön uusimman version sekä profiloidun linkin arviointityökaluun
 * opiskelijalle itselleen
