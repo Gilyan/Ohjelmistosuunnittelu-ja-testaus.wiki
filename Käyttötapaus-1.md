@@ -60,7 +60,7 @@ v3
 
 ### Käyttötiheys
 
-Uusia opinnäytetöitä kirjataan järjestelmään noin 50 kappaletta kuukausittain.
+Uusia opinnäytetöitä kirjataan järjestelmään noin 200 kappaletta kuukausittain.
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
 
