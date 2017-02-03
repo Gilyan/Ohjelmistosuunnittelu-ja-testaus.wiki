@@ -46,9 +46,9 @@ Alkuperäinen lähde: wikipedia.org
 
 ### Poikkeukset
  
-P1 - Järjestelmä ei löydä opiskelijanumerolla tietoja ja pyytää ohjaajaa tarkistamaan numeron ja syöttämään sen uudelleen.
+(P1) Järjestelmä ei löydä opiskelijanumerolla tietoja ja pyytää ohjaajaa tarkistamaan numeron ja syöttämään sen uudelleen.
 
-P2 - Järjestelmä ei löydä opettajan nimellä tietoja ja pyytää ohjaajaa tarkistamaan nimen ja syöttämään sen uudelleen.
+(P2) Järjestelmä ei löydä opettajan nimellä tietoja ja pyytää ohjaajaa tarkistamaan nimen ja syöttämään sen uudelleen.
 	
 ### Lopputulos	
 
