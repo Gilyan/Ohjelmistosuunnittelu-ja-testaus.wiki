@@ -34,9 +34,15 @@ Alkuperäinen lähde: wikipedia.org
 
 1. Ohjaaja syöttää opinnäytetyön tekijän opiskelijanumeron järjestelmään.
 2. Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot.
-3. Ohjaaja tarkistaa, että tuli oikea opiskelija ja tallentaa tiedot.
-4. 
-5. 
+3. Ohjaaja tarkistaa, että tuli oikeat tiedot ja tallentaa.
+4. Ohjaaja syöttää 2. ohjaajan nimen järjestelmään.
+5. Järjestelmä hakee nimen perusteella 2. ohjaajan tiedot.
+6. Ohjaaja tarkistaa, että tuli oikeat tiedot ja tallentaa.
+7. Ohjaaja syöttää vertaisarvioijan opiskelijanumeron järjestelmään.
+8. Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot.
+9. Ohjaaja tarkistaa, että tuli oikeat tiedot ja tallentaa.
+10. Ohjaaja syöttää työn tilaajan tiedot järjestelmään manuaalisesti ja tallentaa.
+
 
 ### Poikkeukset
  
