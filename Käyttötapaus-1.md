@@ -1,6 +1,6 @@
 ## Opinnäytetyön lisääminen arviointityökaluun
 
-Opettaja lisää uuden opinnäytetyön arviointityökaluun.
+Opinnäytetyön 1. ohjaaja lisää uuden opinnäytetyön arviointityökaluun.
 
 ## Kuva
 
@@ -26,23 +26,17 @@ Alkuperäinen lähde: wikipedia.org
 
 ### Esitiedot/ehdot
 
-* Opettaja on kirjautunut arviointityökaluun omilla tunnuksillaan ja aloittanut uuden opinnäytetyön kirjaamisen.
+* Ohjaaja on kirjautunut arviointityökaluun omilla tunnuksillaan ja aloittanut uuden opinnäytetyön kirjaamisen.
 * Järjestelmä luo tyhjän lomakkeen, jonne voi täyttää tietoja.
-* Opettajalla tulee olla kaikkien opinnäytetyön arviointiin osallistujien tiedot järjestelmään syöttämistä varten.
-* 
-
-
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+* Ohjaajalla tulee olla kaikkien opinnäytetyön arviointiin osallistujien tiedot järjestelmään syöttämistä varten.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+* 1 Ohjaaja syöttää opinnäytetyön tekijän opiskelijanumeron järjestelmään.
+* 2 Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot.
+* 3 Ohjaaja tarkistaa, että tuli oikea opiskelija ja tallentaa tiedot.
+* 4 
+* 5 
 
 ### Poikkeukset
  
