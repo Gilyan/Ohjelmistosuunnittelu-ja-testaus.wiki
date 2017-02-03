@@ -43,6 +43,8 @@ Tiina saa tallennettua oman arvionsa työstään järjestelmään.
 
 v1 - Arviointilomakkeen yhteydessä voi kirjoittaa omaa palautetta vapaaseen kirjoituskenttään.
 
+v2 - Tietojen tallennus tapahtuu reaaliajassa.
+
 ### Käyttötiheys
 
 Opinnäytetöitä arvioidaan noin 200 kappaletta kuukausittain.
