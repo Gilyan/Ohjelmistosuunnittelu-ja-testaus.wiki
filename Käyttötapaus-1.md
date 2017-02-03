@@ -15,7 +15,7 @@ Alkuperäinen lähde: wikipedia.org
 	
 ### Käyttäjäroolit
 
-|:--|:--|:--|
+|:---|:---|:---|
 | rooli 1 | 1. ohjaaja | Kaikki oikeudet |
 | rooli 2 | 2. ohjaaja | Luku- ja kirjoitusoikeudet |
 | rooli 3 | opiskelija | Lukuoikeudet |
