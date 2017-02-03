@@ -16,13 +16,21 @@ Alkuperäinen lähde: wikipedia.org
 	
 ### Käyttäjäroolit
 
-| rooli | kuka | Oikeudet |
+| Rooli | Kuka | Oikeudet |
 |:--|:--|:--|
 | rooli 1 | 1. ohjaaja | Kaikki oikeudet |
 | rooli 2 | 2. ohjaaja | Luku- ja kirjoitusoikeudet |
 | rooli 3 | opiskelija | Lukuoikeudet |
+| rooli 4 | työn tilaaja | Lukuoikeudet |
+| rooli 5 | vertaisarvioija | Lukuoikeudet |
 
-### Esitiedot/ehdot	
+### Esitiedot/ehdot
+
+* Opettaja on kirjautunut arviointityökaluun omilla tunnuksillaan ja aloittanut uuden opinnäytetyön kirjaamisen.
+* Järjestelmä luo tyhjän lomakkeen, jonne voi täyttää tietoja.
+* Opettajalla tulee olla kaikkien opinnäytetyön arviointiin osallistujien tiedot järjestelmään syöttämistä varten.
+* 
+
 
   * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
   * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
