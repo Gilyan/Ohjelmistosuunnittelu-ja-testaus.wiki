@@ -78,7 +78,7 @@ Seuraavassa on kuvattu opiskelijan palvelupolku:
 
 Seuraavassa on kuvattu 1. ohjaajan palvelupolku:
 
-![](opettajan_palvelupolku.JPG)
+![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opettajan_palvelupolku.JPG)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
