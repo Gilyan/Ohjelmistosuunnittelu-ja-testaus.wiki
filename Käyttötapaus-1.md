@@ -14,9 +14,9 @@ Opinnäytetyön 1. ohjaaja lisää uuden opinnäytetyön arviointityökaluun.
 |:--|:--|:--|
 | rooli 1 | 1. ohjaaja | Kaikki oikeudet |
 | rooli 2 | 2. ohjaaja | Luku- ja kirjoitusoikeudet |
-| rooli 3 | opiskelija | Lukuoikeudet |
-| rooli 4 | työn tilaaja | Lukuoikeudet |
-| rooli 5 | vertaisarvioija | Lukuoikeudet |
+| rooli 3 | opiskelija | Luku- ja kirjoitusoikeudet|
+| rooli 4 | työn tilaaja | Luku- ja kirjoitusoikeudet|
+| rooli 5 | vertaisarvioija | Luku- ja kirjoitusoikeudet|
 
 ### Esitiedot/ehdot
 
