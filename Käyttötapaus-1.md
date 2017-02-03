@@ -32,11 +32,11 @@ Alkuperäinen lähde: wikipedia.org
 
 ### Käyttötapauksen kuvaus
 
-* 1 Ohjaaja syöttää opinnäytetyön tekijän opiskelijanumeron järjestelmään.
-* 2 Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot.
-* 3 Ohjaaja tarkistaa, että tuli oikea opiskelija ja tallentaa tiedot.
-* 4 
-* 5 
+1. Ohjaaja syöttää opinnäytetyön tekijän opiskelijanumeron järjestelmään.
+2. Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot.
+3. Ohjaaja tarkistaa, että tuli oikea opiskelija ja tallentaa tiedot.
+4. 
+5. 
 
 ### Poikkeukset
  
