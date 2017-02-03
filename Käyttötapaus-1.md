@@ -10,8 +10,9 @@ Alkuperäinen lähde: wikipedia.org
 
 ###Laatija
 
-  * 3.2.2017 / 0.1
-  * Opinnäytetyön lisäämisprosessi.
+* minä
+* 3.2.2017 / 0.1
+* Opinnäytetyön lisäämisprosessi.
 	
 ### Käyttäjäroolit
 
