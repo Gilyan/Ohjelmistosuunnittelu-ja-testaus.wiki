@@ -105,7 +105,7 @@ TÄNNE TEKSTIÄ
 | Käyttötapaus | Linkki | Muuta |
 |:-:|:-:|:-:|
 | Opinnäytetyön lisääminen arviointityökaluun | [Use Case 1](Käyttötapaus 1) | - |
-| Käyttötapaus 2 | [Use Case 2](Käyttötapaus 2) | - |
+| Painotetun keskiarvon laskeminen | [Use Case 2](Käyttötapaus 2) | - |
 | Käyttötapaus LOREM IPSUM3 | [Use Case 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
 | Käyttötapaus LOREM IPSUM3 | [Use Case 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
 | Käyttötapaus LOREM IPSUM3 | [Use Case 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md) | - |
