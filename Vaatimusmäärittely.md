@@ -78,7 +78,7 @@ Seuraavassa on kuvattu opiskelijan palvelupolku:
 
 Seuraavassa on kuvattu 1. ohjaajan palvelupolku:
 
-![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opettajan_palvelupolku.JPG)
+![](opettajan_palvelupolku.JPG)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
@@ -100,7 +100,7 @@ TÄNNE TEKSTIÄ
 
 [Käyttötapaus 1] (Käyttötapaus 1)
 
-[Käyttötapaus 2] (https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)
+[Käyttötapaus 2] (Käyttötapaus 2)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
