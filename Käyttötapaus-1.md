@@ -44,13 +44,14 @@ Opinnäytetyön 1. ohjaaja lisää uuden opinnäytetyön arviointityökaluun.
 
 (P2) Järjestelmä ei löydä opettajan nimellä tietoja ja pyytää ohjaajaa tarkistamaan nimen ja syöttämään sen uudelleen.
 	
-### Lopputulos	
+### Lopputulos
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Lopputyölle on nyt luotu raportointipohja. Kaikkien osallistujien nimet on tallennettu tietokantaan ja linkitetty opinnäytetyöhön.
+
+Muut vaatimukset 
+v1 - opiskelijoiden ja opettajien tietojen haku rekisteristä ei saa kestää yli 5 sekuntia.
+v2 - raportointipohja lähettää automaattisesti jokaiselle osanottajalle sähköpostin, jossa pyydetään vahvistamaan osallistuminen sekä varmistamaan, että sähköposti on oikein.
+v3 - raportointipohja lähettää automaattisesti jokaiselle osanottajalle sähköpostin, jossa ilmoitetaan yksilöity linkki ja salasana raportointipohjaan
 
 ### Käyttötiheys
 
