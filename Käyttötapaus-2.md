@@ -1,30 +1,26 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## Painotetun keskiarvon laskeminen
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Arviointiohjelma laskee jokaisen arvioijan antamien arvosanojen perusteella painotetun keskiarvon, jonka perusteella työlle muodostuu yksi arvosana.
 
-## Kuva
+###Laatija
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
-
-###Laatija	Kirjataan laatijan nimi.
-
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+* minä
+* 3.2.2017 / 0.1
+* Opinnäytetyön arvosanan muodostumisprosessi.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+| Rooli | Kuka | Oikeudet |
+|:--|:--|:--|
+| rooli 1 | 1. ohjaaja | Kaikki oikeudet |
+| rooli 2 | 2. ohjaaja | Luku- ja kirjoitusoikeudet |
+| rooli 3 | opiskelija | Luku- ja kirjoitusoikeudet |
+| rooli 4 | työn tilaaja | Luku- ja kirjoitusoikeudet |
+| rooli 5 | vertaisarvioija | Luku- ja kirjoitusoikeudet |
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+* Jokainen opinnäytetyöhön osallistuva osapuoli on käynyt jättämässä oman arvionsa työstä.
 
 ### Käyttötapauksen kuvaus
 
