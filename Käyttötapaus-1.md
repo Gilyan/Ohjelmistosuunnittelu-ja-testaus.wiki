@@ -48,16 +48,15 @@ Opinnäytetyön 1. ohjaaja lisää uuden opinnäytetyön arviointityökaluun.
 
 Lopputyölle on nyt luotu raportointipohja. Kaikkien osallistujien nimet on tallennettu tietokantaan ja linkitetty opinnäytetyöhön.
 
-Muut vaatimukset 
+### Muut vaatimukset 
+
 v1 - Opiskelijoiden ja opettajien tietojen haku rekisteristä ei saa kestää yli 5 sekuntia.
 
-v2 - Raportointipohja lähettää automaattisesti jokaiselle osanottajalle sähköpostin, jossa pyydetään vahvistamaan osallistuminen sekä varmistamaan, että sähköposti on oikein. Sähköpostissa välitetään kertakäyttöinen salasana, joka tulee vaihtaa varmistuksen yhteydessä.
+v2 - Raportointipohja lähettää automaattisesti jokaiselle osanottajalle sähköpostin, jossa pyydetään vahvistamaan osallistuminen sekä varmistamaan, että sähköposti on oikein. 
 
-v3 - Raportointipohja lähettää automaattisesti jokaiselle osanottajalle sähköpostin, jossa ilmoitetaan yksilöity linkki ja salasana raportointipohjaan
+v3 - Sähköpostissa välitetään kertakäyttöinen salasana, joka tulee vaihtaa varmistuksen yhteydessä.
 
 ### Käyttötiheys
 
 Uusia opinnäytetöitä kirjataan järjestelmään noin 200 kappaletta kuukausittain.
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
 
