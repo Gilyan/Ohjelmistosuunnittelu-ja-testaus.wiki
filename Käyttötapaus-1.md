@@ -1,7 +1,6 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## Opinnäytetyön lisääminen arviointityökaluun
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Opettaja lisää uuden opinnäytetyön arviointityökaluun.
 
 ## Kuva
 
