@@ -33,28 +33,21 @@ Alkuperäinen lähde: wikipedia.org
 ### Käyttötapauksen kuvaus
 
 1. Ohjaaja syöttää opinnäytetyön tekijän opiskelijanumeron järjestelmään.
-2. Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot.
+2. Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot. (P1)
 3. Ohjaaja tarkistaa, että tuli oikeat tiedot ja tallentaa.
 4. Ohjaaja syöttää 2. ohjaajan nimen järjestelmään.
-5. Järjestelmä hakee nimen perusteella 2. ohjaajan tiedot.
+5. Järjestelmä hakee nimen perusteella 2. ohjaajan tiedot. (P2)
 6. Ohjaaja tarkistaa, että tuli oikeat tiedot ja tallentaa.
 7. Ohjaaja syöttää vertaisarvioijan opiskelijanumeron järjestelmään.
-8. Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot.
+8. Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot. (P1)
 9. Ohjaaja tarkistaa, että tuli oikeat tiedot ja tallentaa.
 10. Ohjaaja syöttää työn tilaajan tiedot järjestelmään manuaalisesti ja tallentaa.
 11. Järjestelmä ilmoittaa, että arviointisivusto on nyt tehty.
 
 ### Poikkeukset
  
-   * P1	
-
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
+* P1 - Järjestelmä ei löydä opiskelijanumerolla tietoja ja pyytää ohjaajaa tarkistamaan numeron ja syöttämään sen uudelleen.
+* P2 - Järjestelmä ei löydä opettajan nimellä tietoja ja pyytää ohjaajaa tarkistamaan nimen ja syöttämään sen uudelleen.
 	
 ### Lopputulos	
 
