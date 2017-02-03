@@ -2,12 +2,6 @@
 
 Opinnäytetyön 1. ohjaaja lisää uuden opinnäytetyön arviointityökaluun.
 
-## Kuva
-
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
-
 ###Laatija
 
 * minä
