@@ -105,8 +105,7 @@ TÄNNE TEKSTIÄ
 | Käyttötapaus | Linkki | Muuta |
 |:-:|:-:|:-:|
 | Opinnäytetyön lisääminen arviointityökaluun | [Use Case 1](Käyttötapaus 1) | - |
-| Painotetun keskiarvon laskeminen | [Use Case 2](Käyttötapaus 2) | - |
-| Opiskelijan itsearviointi | [Use Case 3](Käyttötapaus 3) | - |
+| Opiskelijan itsearviointi | [Use Case 2](Käyttötapaus 2) | - |
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
