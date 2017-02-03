@@ -42,7 +42,7 @@ minä
 
 ## Asiakastarina
 
-Tiina Tunnollinen on opiskelija. Hän on sopinut työnantajan kanssa opinnäytetyön teosta ja esittää ehdotuksen koulutusvastaavalle. Koulutusvastaava hyväksyy aiheen ja määrää Tiinan työlle kaksi ohjaajaa. 1. ohjaajan tehtävänä on opastaa Tiinaa koko työn ajan.
+[Tiina Tunnollinen](Profiili 1) on opiskelija. Hän on sopinut työnantajan kanssa opinnäytetyön teosta ja esittää ehdotuksen koulutusvastaavalle. Koulutusvastaava hyväksyy aiheen ja määrää Tiinan työlle kaksi ohjaajaa. 1. ohjaajan tehtävänä on opastaa Tiinaa koko työn ajan.
 
 Tiina työstää opinnäytetyötä ja kun se alkaa olemaan valmis, 1. ohjaaja käy avaamassa arviointimahdollisuuden arviointityökaluun. Ohjelma lähettää sähköpostit Tiinalle itselleen, työn tilaajalle, 1. ohjaajalle, 2. ohjaajalle sekä vertaisarvioijalle. Sähköpostissa toimitetaan viimeisin versio opinnäytetyöstä sekä profiloitu linkki arviointityökaluun.
 
