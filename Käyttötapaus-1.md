@@ -11,14 +11,13 @@ Alkuperäinen lähde: wikipedia.org
 ###Laatija	Kirjataan laatijan nimi.
 
   * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * Prosessi	Opinnäytetyön lisäämisprosessi.
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	1. ohjaaja	Kaikki oikeudet
+  * rooli 2	2. ohjaaja	Luku- ja kirjoitusoikeudet
+  * rooli 3	opiskelija	Lukuoikeudet
 
 ### Esitiedot/ehdot	
 
