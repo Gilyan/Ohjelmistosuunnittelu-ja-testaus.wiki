@@ -45,6 +45,8 @@ v1 - Arviointilomakkeen yhteydessä voi kirjoittaa omaa palautetta vapaaseen kir
 
 v2 - Tietojen tallennus tapahtuu reaaliajassa.
 
+v3 - Arvosanoja voi käydä muokkaamassa jälkikäteen, ennen lopullisen arvosanan muodostumista.
+
 ### Käyttötiheys
 
 Opinnäytetöitä arvioidaan noin 200 kappaletta kuukausittain.
