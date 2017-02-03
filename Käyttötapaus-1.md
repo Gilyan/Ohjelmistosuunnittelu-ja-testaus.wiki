@@ -8,12 +8,12 @@ Opettaja lisää uuden opinnäytetyön arviointityökaluun.
 
 Alkuperäinen lähde: wikipedia.org
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Opinnäytetyön lisäämisprosessi.
+  * 3.2.2017 / 0.1
+  * Opinnäytetyön lisäämisprosessi.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
   * rooli 1	1. ohjaaja	Kaikki oikeudet
   * rooli 2	2. ohjaaja	Luku- ja kirjoitusoikeudet
