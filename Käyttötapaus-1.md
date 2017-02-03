@@ -58,16 +58,9 @@ Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
 v2	
 v3	
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
-Esim. Muutoksia tehdään n.100/päivässä
+Uusia opinnäytetöitä kirjataan järjestelmään noin 50 kappaletta kuukausittain.
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
 
-
-
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
-
-Kiitokset alkuperäisen tekijöille!
