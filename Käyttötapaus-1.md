@@ -42,7 +42,7 @@ Alkuperäinen lähde: wikipedia.org
 8. Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot.
 9. Ohjaaja tarkistaa, että tuli oikeat tiedot ja tallentaa.
 10. Ohjaaja syöttää työn tilaajan tiedot järjestelmään manuaalisesti ja tallentaa.
-
+11. Järjestelmä ilmoittaa, että arviointisivusto on nyt tehty.
 
 ### Poikkeukset
  
