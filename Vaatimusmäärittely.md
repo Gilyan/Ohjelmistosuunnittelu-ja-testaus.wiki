@@ -102,8 +102,6 @@ TÄNNE TEKSTIÄ
 
 [Käyttötapaus 2] (https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)
 
-[LUE OHJE] (https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md)
-
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 TÄNNE TEKSTIÄ
