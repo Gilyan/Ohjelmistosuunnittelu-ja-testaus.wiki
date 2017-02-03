@@ -101,6 +101,7 @@ TÄNNE TEKSTIÄ
 TÄNNE TEKSTIÄ
 
 [Käyttötapaus 1] (https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+
 [Käyttötapaus 2] (https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)
 
 
