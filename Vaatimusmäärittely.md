@@ -93,7 +93,7 @@ TÄNNE TEKSTIÄ
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | Kategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:--|:--|
 | TO001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | Toiminnallinen | 
 | TO002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | Toiminnallinen | 
 | TO003 | Järjestelmän pitää pystyä hakemaan opiskelijanumeron perusteella opiskelijan tiedot | Toiminnallinen  | 
@@ -108,7 +108,7 @@ TÄNNE TEKSTIÄ
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | Kategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:--|:--|
 | ET001 | Toimii kaikilla yleisimmillä selaimilla | Ei-toiminnallinen | 
 | ET002 | Kielivaihtoehtoina suomi, englanti, ruotsi | Ei-toiminnallinen |
 | ET003 | Toimii vähintään 200 yhtäaikaisen käyttäjän käyttäessä ohjelmaa | Ei-toiminnallinen |
@@ -118,14 +118,14 @@ TÄNNE TEKSTIÄ
 ### Suorituskykyvaatimukset (Performance Requirements)
 
 | Id | Vaatimuksen kuvaus | Kategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:--|:--|
 | SU001 | Opiskelijan tietojen tulee löytyä 2s kuluessa, kun niitä haetaan opiskelijanumerolla | Suorituskyky | 
 | SU002 | Arviointisivuston luomiseen ei mene 5s kauempaa | Suorituskyky |
 
 ### Tietoturvavaatimukset (Data Security Requirements)
 
 | Id | Vaatimuksen kuvaus | Kategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:--|:--|
 | TT001 | Vain opinnäytetyön arvioijiksi merkatut henkilöt voivat tarkastella sitä | Tietoturva| 
 | TT002 | Yhteys pitää olla salattu | Tietoturva|
 | TT003 | Jos järjestelmässä ei tehdä mitään 15 minuuttiin, käyttäjä heitetään ulos | Tietoturva|
