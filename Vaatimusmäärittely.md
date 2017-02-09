@@ -1,9 +1,8 @@
 ## Sisällysluettelo
 
-* [Asiakastarina](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakastarina)
+* [Asiakastarina ja asiakaspolku](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4kuva-stakeholder-map)
-* [Asiakaspolku](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
@@ -40,7 +39,7 @@ Karo Saharinen
 
 minä
 
-## Asiakastarina
+## Asiakastarina ja asiakaspolku
 
 Tästä pääset tutustumaan opiskelijan asiakastarinaan sekä opiskelijan palvelupolkuun.
 
@@ -65,13 +64,6 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
 
 ![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/Sidosryhma.png)
 
-## Asiakaspolku (Customer Journey)
-
-Seuraavista linkeistä pääset tutustumaan opinnäytetyötä tekevän opiskelijan sekä 1. ohjaajan palvelupolkuihin
-
-
-
-* [1. ohjaajan palvelupolku](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opettajan_palvelupolku.JPG)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
@@ -205,7 +197,9 @@ TÄNNE JUTTUHOMMIA
 
 ### Dokumentit, standardit ja lähteet
 
-TÄNNE TEKSTIÄ
+Ekstra:
+
+* [1. ohjaajan palvelupolku](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opettajan_palvelupolku.JPG)
 
 
 *Lähteet*
