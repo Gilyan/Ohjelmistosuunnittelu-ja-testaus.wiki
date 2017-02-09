@@ -58,7 +58,7 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
   * [Profiilikuvaus - Tiina Tunnollinen](Profiili 1) 
   * [Profiilikuvaus - Lassi Lusmu](Profiili 2)
 * vertaisarvioijat, jotka arvioivat opinnäytetyön
-  * [Profiilikuvaus - Vilma Vertaaja](Profiili 6) 
+  * [Profiilikuvaus - Wilma Wertaaja](Profiili 6) 
 * opettajat, jotka ohjaavat opinnäytetyön etenemistä
   * [Profiilikuvaus - Olavi Opettaja](Profiili 4)
 * toimeksiantajat, jotka ovat tilanneet opinnäytetyön opiskelijalta
