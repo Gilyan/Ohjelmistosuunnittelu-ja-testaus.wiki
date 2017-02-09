@@ -116,51 +116,20 @@ TÄNNE TEKSTIÄ
 | ET004 | Mahdolliset päivitykset (ylläpito) eivät katkaise arviointityökalun käyttöä | Ei-toiminnallinen |
 | ET005 | Toimii jollain muulla kuin LAMP-stackilla | Ei-toiminnallinen |
 
-### Suorituskyky? (Performance)
+### Suorituskykyvaatimukset (Performance Requirements)
 
-TÄNNE TEKSTIÄ
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| SU001 | Opiskelijan tietojen tulee löytyä 2s kuluessa, kun niitä haetaan opiskelijanumerolla | Suorituskyky | 
+| SU002 | Arviointisivuston luomiseen ei mene 5s kauempaa | Suorituskyky |
 
-### Luotettavuus?
+### Tietoturvavaatimukset (Data Security Requirements)
 
-TÄNNE TEKSTIÄ
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
-
-### Tietoturva?
-
-TÄNNE TEKSTIÄ
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
-### Käytettävyys
-
-TÄNNE TEKSTIÄ
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| TT001 | Vain opinnäytetyön arvioijiksi merkatut henkilöt voivat tarkastella sitä | Tietoturva| 
+| TT002 | Yhteys pitää olla salattu | Tietoturva|
+| TT003 | Jos järjestelmässä ei tehdä mitään 15 minuuttiin, käyttäjä heitetään ulos | Tietoturva|
 
 
 ## Palvelu MockUp-prototyyppi
