@@ -5,3 +5,5 @@ Tiina työstää opinnäytetyötä ja kun se alkaa olemaan valmis, 1. ohjaaja k�
 Jokainen sähköpostin vastaanottaja käy kirjaamassa oman arvionsa työkaluun. Kun kaikki ovat käyneet antamassa palautteensa, arviointityökalu laskee painotetun keskiarvon opinnäytetyölle. 
 
 Tämän jälkeen opinnäytetyö arvioidaan vielä palaverissa, jonka perusteella Tiina saa numeron opinnäytetyöstään.
+
+![](opiskelijan_palvelupolku.JPG)
