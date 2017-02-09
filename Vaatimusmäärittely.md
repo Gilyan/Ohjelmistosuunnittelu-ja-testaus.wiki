@@ -1,6 +1,6 @@
 ## Sisällysluettelo
 
-* [Asiakastarina ja asiakaspolku](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakastarina)
+* [Asiakastarina ja asiakaspolku](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakastarina-ja-asiakaspolku)
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Yleinen käyttötapaus](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Vaatimusm%C3%A4%C3%A4rittely#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
