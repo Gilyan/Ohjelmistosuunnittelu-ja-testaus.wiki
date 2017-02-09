@@ -57,6 +57,8 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
 * opiskelijat, jotka tekevät opinnäytetyötään
   * [Profiilikuvaus - Tiina Tunnollinen](Profiili 1) 
   * [Profiilikuvaus - Lassi Lusmu](Profiili 2)
+* vertaisarvioijat, jotka arvioivat opinnäytetyön
+  * [Profiilikuvaus - Vilma Vertaaja](Profiili 6) 
 * opettajat, jotka ohjaavat opinnäytetyön etenemistä
   * [Profiilikuvaus - Olavi Opettaja](Profiili 4)
 * toimeksiantajat, jotka ovat tilanneet opinnäytetyön opiskelijalta
@@ -65,8 +67,6 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
   * [Profiilikuvaus - Harri Huijari](Profiili 5)
 
 ## Sidosryhmäkuva (Stakeholder map)
-
-TÄNNE TEKSTIÄ
 
 ![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/Sidosryhma.png)
 
