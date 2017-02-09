@@ -6,4 +6,4 @@ Jokainen sähköpostin vastaanottaja käy kirjaamassa oman arvionsa työkaluun. 
 
 Tämän jälkeen opinnäytetyö arvioidaan vielä palaverissa, jonka perusteella Tiina saa numeron opinnäytetyöstään.
 
-![](opiskelijan_palvelupolku.JPG)
+![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opiskelijan_palvelupolku.JPG)
