@@ -86,10 +86,8 @@ TÄNNE TEKSTIÄ
 
 ![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/UseCase%20-%20Imgur.png)
 
-| Käyttötapaus | Linkki |
-|:-:|:-:|:-:|
-| Opinnäytetyön lisääminen arviointityökaluun | [Use Case 1](Käyttötapaus 1) | 
-| Opiskelijan itsearviointi | [Use Case 2](Käyttötapaus 2) | 
+[Opinnäytetyön lisääminen arviointityökaluun](Käyttötapaus 1)
+[Opiskelijan itsearviointi](Käyttötapaus 2) 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
