@@ -74,7 +74,7 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
 
 Seuraavista linkeistä pääset tutustumaan opinnäytetyötä tekevän opiskelijan sekä 1. ohjaajan palvelupolkuihin
 
-* [Opiskelijan palvelupolku](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opiskelijan_palvelupolku.JPG)
+* [opiskelijan palvelupolku](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opiskelijan_palvelupolku.JPG)
 
 * [1. ohjaajan palvelupolku](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opettajan_palvelupolku.JPG)
 
