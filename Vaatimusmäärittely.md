@@ -78,42 +78,42 @@ TÄNNE TEKSTIÄ
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | Kategoria |
-|:-:|:--|:--|
-| TO001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | Toiminnallinen | 
-| TO002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | Toiminnallinen | 
-| TO003 | Järjestelmän pitää pystyä hakemaan opiskelijanumeron perusteella opiskelijan tiedot | Toiminnallinen  | 
-| TO004 | Henkilön lisäämisestä lähtee sähköposti ko henkilölle, jossa personoitu kirjautumislinkki | Toiminnallinen | 
-| TO005 | Kun kaikkien arvioijien tiedot on täytetty, järjestelmä luo arviointisivuston | Toiminnallinen | 
-| TO006 | Kun arviointi on tehty, siitä tulee kirjaus järjestelmään | Toiminnallinen | 
-| TO007 | JAMK:in ulkopuolinen henkilö ei pääse järjestelmään| Toiminnallinen | 
-| TO008 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, ylläpitäjälle sposti | Toiminnallinen |
-| TO009 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, parin tunnin IP-banni | Toiminnallinen |  
-| TO010 | Toisen tunnuksilla ei voi kirjautua järjestelmään | Toiminnallinen | 
+|:-:|:--|
+| TO001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | 
+| TO002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | 
+| TO003 | Järjestelmän pitää pystyä hakemaan opiskelijanumeron perusteella opiskelijan tiedot | 
+| TO004 | Henkilön lisäämisestä lähtee sähköposti ko henkilölle, jossa personoitu kirjautumislinkki | 
+| TO005 | Kun kaikkien arvioijien tiedot on täytetty, järjestelmä luo arviointisivuston |
+| TO006 | Kun arviointi on tehty, siitä tulee kirjaus järjestelmään | 
+| TO007 | JAMK:in ulkopuolinen henkilö ei pääse järjestelmään | 
+| TO008 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, ylläpitäjälle sposti | 
+| TO009 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, parin tunnin IP-banni |  
+| TO010 | Toisen tunnuksilla ei voi kirjautua järjestelmään | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:--|:--|
-| ET001 | Toimii kaikilla yleisimmillä selaimilla | Ei-toiminnallinen | 
-| ET002 | Kielivaihtoehtoina suomi, englanti, ruotsi | Ei-toiminnallinen |
-| ET003 | Toimii vähintään 200 yhtäaikaisen käyttäjän käyttäessä ohjelmaa | Ei-toiminnallinen |
-| ET004 | Mahdolliset päivitykset (ylläpito) eivät katkaise arviointityökalun käyttöä | Ei-toiminnallinen |
-| ET005 | Toimii jollain muulla kuin LAMP-stackilla | Ei-toiminnallinen |
+| ET001 | Toimii kaikilla yleisimmillä selaimilla | 
+| ET002 | Kielivaihtoehtoina suomi, englanti, ruotsi | 
+| ET003 | Toimii vähintään 200 yhtäaikaisen käyttäjän käyttäessä ohjelmaa | 
+| ET004 | Mahdolliset päivitykset (ylläpito) eivät katkaise arviointityökalun käyttöä | 
+| ET005 | Toimii jollain muulla kuin LAMP-stackilla | 
 
 ### Suorituskykyvaatimukset (Performance Requirements)
 
 | Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:--|:--|
-| SU001 | Opiskelijan tietojen tulee löytyä 2s kuluessa, kun niitä haetaan opiskelijanumerolla | Suorituskyky | 
-| SU002 | Arviointisivuston luomiseen ei mene 5s kauempaa | Suorituskyky |
+| SU001 | Opiskelijan tietojen tulee löytyä 2s kuluessa, kun niitä haetaan opiskelijanumerolla | 
+| SU002 | Arviointisivuston luomiseen ei mene 5s kauempaa | 
 
 ### Tietoturvavaatimukset (Data Security Requirements)
 
 | Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:--|:--|
-| TT001 | Vain opinnäytetyön arvioijiksi merkatut henkilöt voivat tarkastella sitä | Tietoturva| 
-| TT002 | Yhteys pitää olla salattu | Tietoturva|
-| TT003 | Jos järjestelmässä ei tehdä mitään 15 minuuttiin, käyttäjä heitetään ulos | Tietoturva|
+| TT001 | Vain opinnäytetyön arvioijiksi merkatut henkilöt voivat tarkastella sitä | 
+| TT002 | Yhteys pitää olla salattu |
+| TT003 | Jos järjestelmässä ei tehdä mitään 15 minuuttiin, käyttäjä heitetään ulos | 
 
 
 ## Palvelu MockUp-prototyyppi
