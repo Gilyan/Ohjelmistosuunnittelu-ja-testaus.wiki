@@ -88,16 +88,6 @@ TÄNNE TEKSTIÄ
 
 | Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:-:|:-:|:-:|
-| VA001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | Toiminnallinen osa-alue | 
-| VA002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | Toiminnallinen osa-alue | 
-| VA003 | Järjestelmän pitää pystyä hakemaan opiskelijanumeron perusteella opiskelijan tiedot | Toiminnallinen osa-alue | 
-| VA004 | Henkilön lisäämisestä lähtee sähköposti ko henkilölle, jossa personoitu kirjautumislinkki | Toiminnallinen osa-alue | 
-| VA005 | Kun kaikkien arvioijien tiedot on täytetty, järjestelmä luo arviointisivuston | Toiminnallinen osa-alue | 
-| VA006 | Kun arviointi on tehty, siitä tulee kirjaus järjestelmään | Toiminnallinen osa-alue | 
-| VA007 | JAMK:in ulkopuolinen henkilö ei pääse järjestelmään| Toiminnallinen osa-alue | 
-| VA008 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, ylläpitäjälle sposti | Toiminnallinen osa-alue |
-| VA009 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, parin tunnin IP-banni | Toiminnallinen osa-alue |  
-| VA010 | Toisen tunnuksilla ei voi kirjautua järjestelmään | Toiminnallinen osa-alue | 
 
 
 
@@ -114,16 +104,18 @@ TÄNNE TEKSTIÄ
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-TÄNNE TEKSTIÄ
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
+| VA001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | Toiminnallinen osa-alue | 
+| VA002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | Toiminnallinen osa-alue | 
+| VA003 | Järjestelmän pitää pystyä hakemaan opiskelijanumeron perusteella opiskelijan tiedot | Toiminnallinen osa-alue | 
+| VA004 | Henkilön lisäämisestä lähtee sähköposti ko henkilölle, jossa personoitu kirjautumislinkki | Toiminnallinen osa-alue | 
+| VA005 | Kun kaikkien arvioijien tiedot on täytetty, järjestelmä luo arviointisivuston | Toiminnallinen osa-alue | 
+| VA006 | Kun arviointi on tehty, siitä tulee kirjaus järjestelmään | Toiminnallinen osa-alue | 
+| VA007 | JAMK:in ulkopuolinen henkilö ei pääse järjestelmään| Toiminnallinen osa-alue | 
+| VA008 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, ylläpitäjälle sposti | Toiminnallinen osa-alue |
+| VA009 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, parin tunnin IP-banni | Toiminnallinen osa-alue |  
+| VA010 | Toisen tunnuksilla ei voi kirjautua järjestelmään | Toiminnallinen osa-alue | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
