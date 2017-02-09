@@ -68,7 +68,7 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
 
 TÄNNE TEKSTIÄ
 
-![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/Sidosrym%C3%A4t.png)
+![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/Sidosryhma.png)
 
 ## Asiakaspolku (Customer Journey)
 
