@@ -80,17 +80,6 @@ Seuraavassa on kuvattu 1. ohjaajan palvelupolku:
 
 ![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opettajan_palvelupolku.JPG)
 
-
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-TÄNNE TEKSTIÄ
-
-
-| Id | Vaatimuksen kuvaus | Kategoria |
-|:-:|:-:|:-:|:-:|
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 TÄNNE TEKSTIÄ
@@ -106,20 +95,26 @@ TÄNNE TEKSTIÄ
 
 | Id | Vaatimuksen kuvaus | Kategoria |
 |:-:|:-:|:-:|:-:|
-| VA001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | Toiminnallinen osa-alue | 
-| VA002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | Toiminnallinen osa-alue | 
-| VA003 | Järjestelmän pitää pystyä hakemaan opiskelijanumeron perusteella opiskelijan tiedot | Toiminnallinen osa-alue | 
-| VA004 | Henkilön lisäämisestä lähtee sähköposti ko henkilölle, jossa personoitu kirjautumislinkki | Toiminnallinen osa-alue | 
-| VA005 | Kun kaikkien arvioijien tiedot on täytetty, järjestelmä luo arviointisivuston | Toiminnallinen osa-alue | 
-| VA006 | Kun arviointi on tehty, siitä tulee kirjaus järjestelmään | Toiminnallinen osa-alue | 
-| VA007 | JAMK:in ulkopuolinen henkilö ei pääse järjestelmään| Toiminnallinen osa-alue | 
-| VA008 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, ylläpitäjälle sposti | Toiminnallinen osa-alue |
-| VA009 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, parin tunnin IP-banni | Toiminnallinen osa-alue |  
-| VA010 | Toisen tunnuksilla ei voi kirjautua järjestelmään | Toiminnallinen osa-alue | 
+| TO001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | Toiminnallinen | 
+| TO002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | Toiminnallinen | 
+| TO003 | Järjestelmän pitää pystyä hakemaan opiskelijanumeron perusteella opiskelijan tiedot | Toiminnallinen  | 
+| TO004 | Henkilön lisäämisestä lähtee sähköposti ko henkilölle, jossa personoitu kirjautumislinkki | Toiminnallinen | 
+| TO005 | Kun kaikkien arvioijien tiedot on täytetty, järjestelmä luo arviointisivuston | Toiminnallinen | 
+| TO006 | Kun arviointi on tehty, siitä tulee kirjaus järjestelmään | Toiminnallinen | 
+| TO007 | JAMK:in ulkopuolinen henkilö ei pääse järjestelmään| Toiminnallinen | 
+| TO008 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, ylläpitäjälle sposti | Toiminnallinen |
+| TO009 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, parin tunnin IP-banni | Toiminnallinen |  
+| TO010 | Toisen tunnuksilla ei voi kirjautua järjestelmään | Toiminnallinen | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-TÄNNE TEKSTIÄ
+| Id | Vaatimuksen kuvaus | Kategoria |
+|:-:|:-:|:-:|:-:|
+| ET001 | Toimii kaikilla yleisimmillä selaimilla | Ei-toiminnallinen | 
+| ET002 | Kielivaihtoehtoina suomi, englanti, ruotsi | Ei-toiminnallinen |
+| ET003 | Toimii vähintään 200 yhtäaikaisen käyttäjän käyttäessä ohjelmaa | Ei-toiminnallinen |
+| ET004 | Mahdolliset päivitykset (ylläpito) eivät katkaise arviointityökalun käyttöä | Ei-toiminnallinen |
+| ET005 | Toimii jollain muulla kuin LAMP-stackilla | Ei-toiminnallinen |
 
 ### Suorituskyky? (Performance)
 
