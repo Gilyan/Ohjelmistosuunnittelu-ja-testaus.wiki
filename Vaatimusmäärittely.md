@@ -72,13 +72,11 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
 
 ## Asiakaspolku (Customer Journey)
 
-Seuraavassa on kuvattu opiskelijan palvelupolku:
+Opiskelijan palvelupolku
 
-![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opiskelijan_palvelupolku.JPG)
+[Opiskelijan palvelupolku](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opiskelijan_palvelupolku.JPG)
 
-Seuraavassa on kuvattu 1. ohjaajan palvelupolku:
-
-![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opettajan_palvelupolku.JPG)
+[1. ohjaajan palvelupolku](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opettajan_palvelupolku.JPG)
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
