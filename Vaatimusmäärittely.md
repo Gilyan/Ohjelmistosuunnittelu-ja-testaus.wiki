@@ -94,10 +94,10 @@ TÄNNE TEKSTIÄ
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:--|:--|
-| ET001 | Toimii kaikilla yleisimmillä selaimilla | 
+| ET001 | Toimii kaikilla yleisimmillä selaimilla ([käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)) | 
 | ET002 | Kielivaihtoehtoina suomi, englanti, ruotsi | 
 | ET003 | Toimii vähintään 200 yhtäaikaisen käyttäjän käyttäessä ohjelmaa | 
-| ET004 | Mahdolliset päivitykset (ylläpito) eivät katkaise arviointityökalun käyttöä | 
+| ET004 | Mahdolliset päivitykset (ylläpito) eivät katkaise arviointityökalun käyttöä ([käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)) | 
 | ET005 | Toimii jollain muulla kuin LAMP-stackilla | 
 
 ### Suorituskykyvaatimukset (Performance Requirements)
@@ -113,7 +113,7 @@ TÄNNE TEKSTIÄ
 |:-:|:--|:--|
 | TT001 | Vain opinnäytetyön arvioijiksi merkatut henkilöt voivat tarkastella sitä | 
 | TT002 | Yhteys pitää olla salattu |
-| TT003 | Jos järjestelmässä ei tehdä mitään 15 minuuttiin, käyttäjä heitetään ulos | 
+| TT003 | Jos järjestelmässä ei tehdä mitään 15 minuuttiin, käyttäjä heitetään ulos ([käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)) | 
 
 
 ## Palvelu MockUp-prototyyppi
