@@ -50,11 +50,11 @@ Lopputyölle on nyt luotu raportointipohja. Kaikkien osallistujien nimet on tall
 
 ### Muut vaatimukset 
 
-v1 - Opiskelijoiden ja opettajien tietojen haku rekisteristä ei saa kestää yli 5 sekuntia.
+SU001 - Opiskelijan tietojen tulee löytyä 2s kuluessa, kun niitä haetaan opiskelijanumerolla.
 
-v2 - Raportointipohja lähettää automaattisesti jokaiselle osanottajalle sähköpostin, jossa pyydetään vahvistamaan osallistuminen sekä varmistamaan, että sähköposti on oikein. 
+TO004 - Henkilön lisäämisestä lähtee sähköposti ko henkilölle, jossa personoitu kirjautumislinkki.
 
-v3 - Sähköpostissa välitetään kertakäyttöinen salasana, joka tulee vaihtaa varmistuksen yhteydessä.
+TO005 - Kun kaikkien arvioijien tiedot on täytetty, järjestelmä luo arviointisivuston
 
 ### Käyttötiheys
 
