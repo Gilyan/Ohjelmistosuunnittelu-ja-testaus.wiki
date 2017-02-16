@@ -43,11 +43,11 @@ Tiina saa tallennettua oman arvionsa työstään järjestelmään.
 
 ### Muut vaatimukset 
 
-v1 - Arviointilomakkeen yhteydessä voi kirjoittaa omaa palautetta vapaaseen kirjoituskenttään.
+ET001 - Toimii kaikilla yleisimmillä selaimilla.
 
-v2 - Tietojen tallennus tapahtuu reaaliajassa.
+ET004 - Mahdolliset päivitykset (ylläpito) eivät katkaise arviointityökalun käyttöä.
 
-v3 - Arvosanoja voi käydä muokkaamassa jälkikäteen, ennen lopullisen arvosanan muodostumista.
+TT003 - Jos järjestelmässä ei tehdä mitään 15 minuuttiin, käyttäjä heitetään ulos.
 
 ### Käyttötiheys
 
