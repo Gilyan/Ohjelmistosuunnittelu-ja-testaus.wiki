@@ -119,7 +119,7 @@ TÄNNE TEKSTIÄ
 ## Palvelu MockUp-prototyyppi
 
 
-TÄNNE TEKSTIÄ
+[Tästä palvelun prototyyppiin](https://www.fluidui.com/editor/live/preview/p_DvBxMHOwwolTp9RUhwiI8aT9ZeaxeeUr.1487256564264)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
