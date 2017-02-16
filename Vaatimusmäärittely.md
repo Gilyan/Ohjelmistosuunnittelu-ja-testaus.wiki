@@ -67,9 +67,7 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-TÄNNE TEKSTIÄ
-
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/UseCase%20-%20Imgur.png)
+![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/use_case_diagram.jpg)
 
 [Opinnäytetyön lisääminen arviointityökaluun](Käyttötapaus 1)
 
