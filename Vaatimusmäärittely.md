@@ -124,7 +124,7 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
 TÄNNE TEKSTIÄ
 
 | Ominaisuus | Prioriteetti |
-| :-: | :-: | :-: |
+| :-- | :-- | 
 | [Opiskelijakohtainen arviointisivusto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | 
 | [Lokalisaatio](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | 
 | [Keskiarvon laskeminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | 
