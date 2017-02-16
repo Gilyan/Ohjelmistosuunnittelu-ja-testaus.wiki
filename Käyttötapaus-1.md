@@ -1,6 +1,6 @@
 ## Opinnäytetyön lisääminen arviointityökaluun
 
-Opinnäytetyön 1. ohjaaja lisää uuden opinnäytetyön arviointityökaluun.
+Opinnäytetyön 1. ohjaajaksi on määrätty [Olavi Opettaja](Profiili 4). Olavi lisää uuden opinnäytetyön arviointityökaluun.
 
 ###Laatija
 
@@ -12,7 +12,7 @@ Opinnäytetyön 1. ohjaaja lisää uuden opinnäytetyön arviointityökaluun.
 
 | Rooli | Kuka | Oikeudet |
 |:--|:--|:--|
-| rooli 1 | 1. ohjaaja | Kaikki oikeudet |
+| rooli 1 | [1. ohjaaja](Profiili 4) | Kaikki oikeudet |
 | rooli 2 | 2. ohjaaja | Luku- ja kirjoitusoikeudet |
 | rooli 3 | opiskelija | Luku- ja kirjoitusoikeudet|
 | rooli 4 | työn tilaaja | Luku- ja kirjoitusoikeudet|
