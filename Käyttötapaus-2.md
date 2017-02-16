@@ -12,7 +12,7 @@ Opiskelija [Tiina Tunnollinen](Profiili 1) k채y j채tt채m채ss채 oman arvionsa ty�
 
 | Rooli | Kuka | Oikeudet |
 |:--|:--|:--|
-| rooli 1 | opiskelija | Luku- ja kirjoitusoikeudet |
+| rooli 1 | [opiskelija](Profiili 1) | Luku- ja kirjoitusoikeudet |
 
 ### Esitiedot/ehdot	
 
