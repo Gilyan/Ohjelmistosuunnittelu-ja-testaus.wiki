@@ -82,8 +82,8 @@ TÄNNE TEKSTIÄ
 | TO001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | 
 | TO002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | 
 | TO003 | Järjestelmän pitää pystyä hakemaan opiskelijanumeron perusteella opiskelijan tiedot | 
-| TO004 | Henkilön lisäämisestä lähtee sähköposti ko henkilölle, jossa personoitu kirjautumislinkki | 
-| TO005 | Kun kaikkien arvioijien tiedot on täytetty, järjestelmä luo arviointisivuston |
+| TO004 | Henkilön lisäämisestä lähtee sähköposti ko henkilölle, jossa personoitu kirjautumislinkki [Käyttötapaus 1](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1) | 
+| TO005 | Kun kaikkien arvioijien tiedot on täytetty, järjestelmä luo arviointisivuston [Käyttötapaus 1](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1) |
 | TO006 | Kun arviointi on tehty, siitä tulee kirjaus järjestelmään | 
 | TO007 | JAMK:in ulkopuolinen henkilö ei pääse järjestelmään | 
 | TO008 | Jos salasana kirjoitetaan 3 kertaa väärin 5 minuutin sisään, ylläpitäjälle sposti | 
@@ -104,7 +104,7 @@ TÄNNE TEKSTIÄ
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:--|:--|
-| SU001 | Opiskelijan tietojen tulee löytyä 2s kuluessa, kun niitä haetaan opiskelijanumerolla | 
+| SU001 | Opiskelijan tietojen tulee löytyä 2s kuluessa, kun niitä haetaan opiskelijanumerolla [Käyttötapaus 1](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1) | 
 | SU002 | Arviointisivuston luomiseen ei mene 5s kauempaa | 
 
 ### Tietoturvavaatimukset (Data Security Requirements)
