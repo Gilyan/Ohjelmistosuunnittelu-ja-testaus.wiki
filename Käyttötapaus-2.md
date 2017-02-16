@@ -27,6 +27,8 @@ Opiskelija [Tiina Tunnollinen](Profiili 1) käy jättämässä oman arvionsa ty�
 5. Tiina kirjaa omat arvosanansa työstään.
 6. Tiina tallentaa lomakkeen. (P3)
 
+[Käyttötapauksen prototyyppi](https://www.fluidui.com/editor/live/preview/p_DvBxMHOwwolTp9RUhwiI8aT9ZeaxeeUr.1487256564264)
+
 ### Poikkeukset
  
 (P1) Linkki ei toimi.
