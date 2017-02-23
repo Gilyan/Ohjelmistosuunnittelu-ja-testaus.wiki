@@ -2,12 +2,6 @@
 
 Arviointisivuston tulee laskea keskiarvo kaikkien jätettyjen arvioiden perusteella. Arvion pystyy jättämään työn tehnyt opiskelija, 1. ohjaaja, 2. ohjaaja, vertaisarvioija sekä työn tilaaja. Näistä lasketaan työlle yksi arvosana.
 
-### Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
-
-Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Opiskelijan itsearviointi](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)
-
 ### Ominaisuuteen liittyvä käyttöliittymänäkymä
 
 Tässä on käyttöliittymänäkymä opiskelijan itsearviointisivustosta. Muiden arvioijien sivusto olisi samanlainen.
