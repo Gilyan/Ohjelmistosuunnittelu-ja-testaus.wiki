@@ -26,11 +26,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * ET003 - Toimii vähintään 200 yhtäaikaisen käyttäjän käyttäessä ohjelmaa
 * ET004 - Mahdolliset päivitykset (ylläpito) eivät katkaise arviointityökalun käyttöä ([käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2))
 
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
-
 ### Ominaisuuteen liittyvät testitapaukset
 
 | Testi  | Testin lähde  | Kuka vastaa  |
