@@ -20,6 +20,8 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 [Tästä palvelun prototyyppiin](https://www.fluidui.com/editor/live/preview/p_DvBxMHOwwolTp9RUhwiI8aT9ZeaxeeUr.1487256564264). Prototyypissä pääsee tutustumaan opiskelijan itsearviointiin.
 
+![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/K%C3%A4ytt%C3%B6liitym%C3%A4n%C3%A4kym%C3%A41.JPG)
+
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
