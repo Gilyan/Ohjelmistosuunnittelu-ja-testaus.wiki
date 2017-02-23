@@ -11,7 +11,7 @@ Tässä on käyttöliittymänäkymä opiskelijan itsearviointisivustosta. Muiden
 
 * TO006 - Kun arviointi on tehty, siitä tulee kirjaus järjestelmään.
 
-### Ominaisuuuteen liittyävät testitapaukset
+### Ominaisuuteen liittyvät testitapaukset
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:--|:--|:--|
