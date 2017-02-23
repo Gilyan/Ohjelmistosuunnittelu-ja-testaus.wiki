@@ -9,13 +9,6 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * [Opinnäytetyön lisääminen arviointityökaluun](Käyttötapaus 1)
 * [Opiskelijan itsearviointi](Käyttötapaus 2) 
 
-
-### Mahdolliset käyttäjätarinat (User Storys)
-
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
-
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
 [Tästä palvelun prototyyppiin](https://www.fluidui.com/editor/live/preview/p_DvBxMHOwwolTp9RUhwiI8aT9ZeaxeeUr.1487256564264). Prototyypissä pääsee tutustumaan opiskelijan itsearviointiin.
@@ -24,13 +17,14 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* TO007	- JAMK:in ulkopuolinen henkilö ei pääse järjestelmään
+* TO010 - Toisen tunnuksilla ei voi kirjautua järjestelmään
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* ET001 - Toimii kaikilla yleisimmillä selaimilla ([käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2))
+* ET003 - Toimii vähintään 200 yhtäaikaisen käyttäjän käyttäessä ohjelmaa
+* ET004 - Mahdolliset päivitykset (ylläpito) eivät katkaise arviointityökalun käyttöä ([käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2))
 
 ### Ominaisuuteen liittyvät rajaukset
 
