@@ -76,7 +76,9 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
 
 ## Touch Point -kuvaus palvelusta
 
+Tästä pääset tutustumaan käyttötapaus 1:stä tehtyyn Touch Point -kuvaukseen:
 
+[Touch Point -kuva](https://www.lucidchart.com/publicSegments/view/bfda8cd1-3a1a-4367-b72b-cef88e982db9/image.jpeg)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
