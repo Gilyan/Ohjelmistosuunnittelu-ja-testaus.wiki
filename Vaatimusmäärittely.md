@@ -125,7 +125,7 @@ TÄNNE TEKSTIÄ
 
 | Ominaisuus | Prioriteetti |
 | :-- | :-- | 
-| [Opiskelijakohtainen arviointisivusto](Opiskelijakohtainen arviointisivusto) | korkea |
+| [Opinnäytetyökohtainen arviointisivusto](Opinnäytetyökohtainen arviointisivusto) | korkea |
 | [Lokalisaatio](Lokalisaatio) | matala |
 | [Keskiarvon laskeminen](Keskiarvon laskeminen) | korkea |
 
