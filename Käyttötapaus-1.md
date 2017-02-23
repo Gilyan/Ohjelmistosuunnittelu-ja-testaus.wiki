@@ -36,7 +36,8 @@ Opinnäytetyön 1. ohjaajaksi on määrätty [Olavi Opettaja](Profiili 4). Olavi
 8. Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot. (P1)
 9. Olavi tarkistaa, että tuli oikeat tiedot ja tallentaa.
 10. Olavi syöttää työn tilaajan tiedot järjestelmään manuaalisesti ja tallentaa.
-11. Järjestelmä ilmoittaa, että arviointisivusto on nyt tehty.
+11. Olavi syöttää työn nimen ja kuvauksen järjestelmään ja tallentaa.
+12. Järjestelmä ilmoittaa, että arviointisivusto on nyt tehty.
 
 ### Poikkeukset
  
