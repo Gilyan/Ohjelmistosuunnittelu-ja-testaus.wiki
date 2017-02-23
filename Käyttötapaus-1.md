@@ -26,16 +26,16 @@ Opinnäytetyön 1. ohjaajaksi on määrätty [Olavi Opettaja](Profiili 4). Olavi
 
 ### Käyttötapauksen kuvaus
 
-1. Ohjaaja syöttää opinnäytetyön tekijän opiskelijanumeron järjestelmään.
+1. Olavi syöttää opinnäytetyön tekijän opiskelijanumeron järjestelmään.
 2. Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot. (P1)
-3. Ohjaaja tarkistaa, että tuli oikeat tiedot ja tallentaa.
-4. Ohjaaja syöttää 2. ohjaajan nimen järjestelmään.
+3. Olavi tarkistaa, että tuli oikeat tiedot ja tallentaa.
+4. Olavi syöttää 2. ohjaajan nimen järjestelmään.
 5. Järjestelmä hakee nimen perusteella 2. ohjaajan tiedot. (P2)
-6. Ohjaaja tarkistaa, että tuli oikeat tiedot ja tallentaa.
-7. Ohjaaja syöttää vertaisarvioijan opiskelijanumeron järjestelmään.
+6. Olavi tarkistaa, että tuli oikeat tiedot ja tallentaa.
+7. Olavi syöttää vertaisarvioijan opiskelijanumeron järjestelmään.
 8. Järjestelmä hakee opiskelijanumeron perusteella opiskelijan tiedot. (P1)
-9. Ohjaaja tarkistaa, että tuli oikeat tiedot ja tallentaa.
-10. Ohjaaja syöttää työn tilaajan tiedot järjestelmään manuaalisesti ja tallentaa.
+9. Olavi tarkistaa, että tuli oikeat tiedot ja tallentaa.
+10. Olavi syöttää työn tilaajan tiedot järjestelmään manuaalisesti ja tallentaa.
 11. Järjestelmä ilmoittaa, että arviointisivusto on nyt tehty.
 
 ### Poikkeukset
