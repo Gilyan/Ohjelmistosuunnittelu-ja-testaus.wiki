@@ -1,14 +1,8 @@
-# Ominaisuus XXXXXXX
-
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
-
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Arviointisivuston tulee laskea keskiarvo kaikkien jätettyjen arvioiden perusteella. Arvion pystyy jättämään työn tehnyt opiskelija, 1. ohjaaja, 2. ohjaaja, vertaisarvioija sekä työn tilaaja. Näistä lasketaan työlle yksi arvosana.
 
-
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+### Tärkeimmät ominaisuuteen liittyvät käyttötapaukset (Use Cases)
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
@@ -22,10 +16,10 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 * _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
 #3
 
-### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
+### Ominaisuuteen liittyvä käyttöliittymänäkymä
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
+Tässä on käyttöliittymänäkymä opiskelijan itsearviointisivustosta. Muiden arvioijien sivusto olisi samansuuntainen.
+![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/K%C3%A4ytt%C3%B6liitym%C3%A4n%C3%A4kym%C3%A41.JPG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
