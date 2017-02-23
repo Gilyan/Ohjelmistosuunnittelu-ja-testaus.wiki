@@ -18,7 +18,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvä käyttöliittymänäkymä
 
-Tässä on käyttöliittymänäkymä opiskelijan itsearviointisivustosta. Muiden arvioijien sivusto olisi samansuuntainen.
+Tässä on käyttöliittymänäkymä opiskelijan itsearviointisivustosta. Muiden arvioijien sivusto olisi samanlainen.
 ![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/K%C3%A4ytt%C3%B6liitym%C3%A4n%C3%A4kym%C3%A41.JPG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
