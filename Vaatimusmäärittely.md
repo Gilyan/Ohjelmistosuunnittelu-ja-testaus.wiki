@@ -121,8 +121,6 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-TÄNNE TEKSTIÄ
-
 | Ominaisuus | Prioriteetti |
 | :-- | :-- | 
 | [Opinnäytetyökohtainen arviointisivusto](Opinnäytetyökohtainen arviointisivusto) | korkea |
