@@ -1,6 +1,6 @@
 ### Kuvaus
 
-Arviointisivuston kielen voi halutessaan vaihtaa ruotsiksi tai englanniksi.
+Arviointisivusto on oletuksena suomenkielinen. Arviointisivuston kielen voi halutessaan vaihtaa ruotsiksi tai englanniksi.
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
