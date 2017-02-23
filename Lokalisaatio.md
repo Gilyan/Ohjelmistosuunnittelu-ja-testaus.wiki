@@ -11,7 +11,9 @@ Arviointisivusto on oletuksena suomenkielinen. Arviointisivuston kielen voi halu
 
 * ET002	- Kielivaihtoehtoina suomi, englanti, ruotsi
 
-### Ominaisuuuteen liittyävät testitapaukset
+### Ominaisuuteen liittyvät testitapaukset
+
+TÄNNE SISÄLTÖÄ
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
