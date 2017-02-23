@@ -74,6 +74,10 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
 
 [Opiskelijan itsearviointi](Käyttötapaus 2) 
 
+## Touch Point -kuvaus palvelusta
+
+
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus |
