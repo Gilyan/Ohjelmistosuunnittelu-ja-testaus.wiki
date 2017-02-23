@@ -125,9 +125,9 @@ TÄNNE TEKSTIÄ
 
 | Ominaisuus | Prioriteetti |
 | :-- | :-- | 
-| [Opiskelijakohtainen arviointisivusto](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | korkea |
-| [Lokalisaatio](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | matala |
-| [Keskiarvon laskeminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | korkea |
+| [Opiskelijakohtainen arviointisivusto](Opiskelijakohtainen arviointisivusto) | korkea |
+| [Lokalisaatio](Lokalisaatio) | matala |
+| [Keskiarvon laskeminen](Keskiarvon laskeminen) | korkea |
 
 
 ## Julkaisun suunnitelma
