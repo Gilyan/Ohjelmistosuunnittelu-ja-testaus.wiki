@@ -74,11 +74,13 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
 
 [Opiskelijan itsearviointi](Käyttötapaus 2) 
 
-## Touch Point -kuvaus palvelusta
+## Swim Lane- ja sekvenssikaaviot
 
-Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyyn Touch Point -kuvaukseen
+Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyihin kuvauksiin
 
-[Touch Point -kuva](https://www.lucidchart.com/publicSegments/view/54f1b9ff-4e61-497f-be07-ac96a43f7231/image.jpeg)
+[Sekvenssikaavio](https://www.lucidchart.com/publicSegments/view/54f1b9ff-4e61-497f-be07-ac96a43f7231/image.jpeg)
+
+[Swim Lane -kaavio](https://www.lucidchart.com/publicSegments/view/bfda8cd1-3a1a-4367-b72b-cef88e982db9/image.jpeg)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
