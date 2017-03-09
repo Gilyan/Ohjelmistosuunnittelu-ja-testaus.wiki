@@ -25,7 +25,7 @@ Vaatimusmäärittelyssä on myös määritelty useampia eri vaatimuksia, joita s
 Näiden lisäksi tässä vaatimusmäärittelyssä pääset tutustumaan muutamaan erilaiseen ominaisuuteen, sekä näiden perusteella tehtyihin testitapauksiin.
 
 
-### Palvelukuvaus
+## Palvelukuvaus
 
 Jyväskylän ammattikorkeakoulusta valmistumiseen opiskelijat tekevät opinnäytetyön. Tällä hetkellä opinnäytetyön arviointiprosessi tehdään täysin manuaalisesti, mitään valmista sovellusta tähän ei ole olemassa. 
 
@@ -39,11 +39,11 @@ Sovelluksen tulisi voida
 
 Tämän lisäksi sovellukseen olisi hyvä kehittää suojausmenetelmiä mahdollisten väärinkäyttöyrityksien estämiseksi.
 
-### Vaatimusmäärittelytyön tilaaja
+## Vaatimusmäärittelytyön tilaaja
 
 Karo Saharinen 
 
-### Vaatimusmäärittelyn toimittaja
+## Vaatimusmäärittelyn toimittaja
 
 minä
 
@@ -114,14 +114,14 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 | ET004 | Mahdolliset päivitykset (ylläpito) eivät katkaise arviointityökalun käyttöä ([käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)) | 
 | ET005 | Toimii jollain muulla kuin LAMP-stackilla | 
 
-### Suorituskykyvaatimukset (Performance Requirements)
+## Suorituskykyvaatimukset (Performance Requirements)
 
 | Id | Vaatimuksen kuvaus | 
 |:-:|:--|:--|
 | SU001 | Opiskelijan tietojen tulee löytyä 2s kuluessa, kun niitä haetaan opiskelijanumerolla ([käyttötapaus 1](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1)) | 
 | SU002 | Arviointisivuston luomiseen ei mene 5s kauempaa | 
 
-### Tietoturvavaatimukset (Data Security Requirements)
+## Tietoturvavaatimukset (Data Security Requirements)
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:--|:--|
@@ -130,12 +130,12 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 | TT003 | Jos järjestelmässä ei tehdä mitään 15 minuuttiin, käyttäjä heitetään ulos ([käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)) | 
 
 
-### Palvelun prototyyppi
+## Palvelun prototyyppi
 
 [Tästä palvelun prototyyppiin](https://www.fluidui.com/editor/live/preview/p_DvBxMHOwwolTp9RUhwiI8aT9ZeaxeeUr.1487256564264)
 
 
-### Tärkeimmät tunnistetut ominaisuudet (Features)
+## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 | Ominaisuus | Prioriteetti |
 | :-- | :-- | 
@@ -154,7 +154,7 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 | [Testitapaus 4](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-4)  | Use Case 4 |  |
 | [Testitapaus 5](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-5)  | Use Case 5 |  |
 
-### Dokumentit ja lähteet
+## Dokumentit ja lähteet
 
 *Ekstra:*
 
