@@ -154,9 +154,9 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 | [Testitapaus 4](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-4)  | Use Case 4 |  |
 | [Testitapaus 5](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-5)  | Use Case 5 |  |
 
-### Dokumentit, standardit ja lähteet
+### Dokumentit ja lähteet
 
-Ekstra:
+*Ekstra:*
 
 * [1. ohjaajan palvelupolku](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/opettajan_palvelupolku.JPG)
 
