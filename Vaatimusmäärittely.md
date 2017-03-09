@@ -19,8 +19,9 @@ Vaatimusmäärittelyssä perehdytään tarkemmin eri sidosryhmiin sekä käyttä
 - Opinnäytetyön lisääminen arviointityökaluun (tästä tehty myös sekvenssikaavio)
 - Opiskelijan itsearviointi (tästä tehty myös prototyyppi)
 
-
 Vaatimusmäärittelyssä on myös määritelty useampia eri vaatimuksia, joita sovelluksen tulisi noudattaa.
+
+Näiden lisäksi tässä vaatimusmäärittelyssä pääset tutustumaan muutamaan erilaiseen ominaisuuteen, sekä näiden perusteella tehtyihin testitapauksiin.
 
 
 ### Palvelukuvaus
