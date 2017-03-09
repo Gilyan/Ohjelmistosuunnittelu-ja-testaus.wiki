@@ -40,6 +40,7 @@ Opinnäytetyön 1. ohjaajaksi on määrätty [Olavi Opettaja](Profiili 4). Olavi
 12. Järjestelmä ilmoittaa, että arviointisivusto on nyt tehty.
 
 [Sekvenssikaavio](https://www.lucidchart.com/publicSegments/view/54f1b9ff-4e61-497f-be07-ac96a43f7231/image.jpeg)
+
 [Swim Lane -kaavio](https://www.lucidchart.com/publicSegments/view/bfda8cd1-3a1a-4367-b72b-cef88e982db9/image.jpeg)
 
 ### Poikkeukset
