@@ -18,6 +18,7 @@ Kyseessä on Jyväskylän ammattikorkeakoululle tehtävän opinnäytetyön rapor
 Vaatimusmäärittelyssä perehdytään tarkemmin eri sidosryhmiin sekä käyttäjäprofiileihin. Tämän lisäksi määrittelystä löytyy kaksi käyttötapausta: 
 - Opinnäytetyön lisääminen arviointityökaluun
 - Opiskelijan itsearviointi
+
 Opinnäytetyön lisäämisprosessista on tehty myös sekvenssikaavio. Opiskelijan itsearviointitapahtumasta löytyy prototyyppi.
 
 Vaatimusmäärittelyssä on myös määritelty useampia eri vaatimuksia, joita sovelluksen tulisi noudattaa.
