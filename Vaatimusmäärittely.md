@@ -146,7 +146,13 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 
 ## Testitapaukset
 
-TÄNNE TAULUKKO
+| Testi  | Testin lähde  | Kuka vastaa  |
+|:--|:--|:--|
+| [Testitapaus 1](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-1)  | Use Case 1 |  |
+| [Testitapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-2)  | Use Case 2 |  |
+| [Testitapaus 3](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-3)  | Use Case 3 |  |
+| [Testitapaus 4](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-4)  | Use Case 4 |  |
+| [Testitapaus 5](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-5)  | Use Case 5 |  |
 
 ### Dokumentit, standardit ja lähteet
 
