@@ -1,12 +1,14 @@
-### Testitapaus ID  : TCID1234
+# Puutteellinen arviointi
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+### Testitapaus ID  : TC002
+
+  * Testitapauksen suunnittelija: Minttu
+  * Testitapauksen hyväksyjä: Minttu
+  * Luontipvm : 16.3.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 16.3.2017 - Minttu - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
