@@ -38,16 +38,18 @@ Opinnäytetyökohtainen arvioinsivusto pitää olla luotu.
 | 8. | Jokaiseen kohtaan annetaan arvosana 2 | Opinnäytetyön keskiarvo on 3,5 |
 | 9. | Klikataan työn tilaajan sivustolla kohtaa "jätä arvio työstä" | sivusto siirtyy arvioinnin antoon |
 | 10. | Jokaiseen kohtaan annetaan arvosana 1 | Opinnäytetyön keskiarvo on 3 |
-| 10. | Tarkistetaan lopullinen arvosana | Opinnäytetyön arvosana on 3 |
+| 11. | Tarkistetaan lopullinen arvosana | Opinnäytetyön arvosana on 3 |
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Jokaisen eri arvioijan arviointisivustolle tulee kirjautua erikseen, kunkin henkilökohtaisilla tunnuksilla.
+* Lopullinen arvosana tarkistetaan 1. ohjaajan sivustolta.
 
 ### Testin lopputilanne (End-State)
 
+Arvosana on muodostettu.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Opinnäytetyön arvosana on 3.
+* FAIL: Opinnäytetyön arvosana ei ole 3.
