@@ -92,7 +92,7 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus |
-| :-: | :-- |
+|:-:|:--|
 | TO001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | 
 | TO002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | 
 | TO003 | Järjestelmän pitää pystyä hakemaan opiskelijanumeron perusteella opiskelijan tiedot | 
@@ -107,7 +107,7 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | 
-| :-: | :-- | :-- |
+|:-:|:--| 
 | ET001 | Toimii kaikilla yleisimmillä selaimilla ([käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)) | 
 | ET002 | Kielivaihtoehtoina suomi, englanti, ruotsi | 
 | ET003 | Toimii vähintään 200 yhtäaikaisen käyttäjän käyttäessä ohjelmaa | 
@@ -117,14 +117,14 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 ## Suorituskykyvaatimukset (Performance Requirements)
 
 | Id | Vaatimuksen kuvaus | 
-|:-:|:--|:--|
+|:-:|:--|
 | SU001 | Opiskelijan tietojen tulee löytyä 2s kuluessa, kun niitä haetaan opiskelijanumerolla ([käyttötapaus 1](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1)) | 
 | SU002 | Arviointisivuston luomiseen ei mene 5s kauempaa | 
 
 ## Tietoturvavaatimukset (Data Security Requirements)
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:--|:--|
+|:-:|:--|
 | TT001 | Vain opinnäytetyön arvioijiksi merkatut henkilöt voivat tarkastella sitä | 
 | TT002 | Yhteys pitää olla salattu |
 | TT003 | Jos järjestelmässä ei tehdä mitään 15 minuuttiin, käyttäjä heitetään ulos ([käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)) | 
