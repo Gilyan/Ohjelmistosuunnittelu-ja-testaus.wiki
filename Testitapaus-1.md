@@ -12,11 +12,11 @@
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Testataan, antaako opinnäytetyön arviointisivusto luotettavan arvosanan annettujen arvioiden perusteella.
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
+[Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen)
 
 * vaatimus,ominaisuus,
 
