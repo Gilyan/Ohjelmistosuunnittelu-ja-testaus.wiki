@@ -16,32 +16,30 @@ Kun kukin arvioija käy jättämättä oman arvionsa opinnäytetyöstä, kyseise
 
 ### Lähde testille
 
-Testi on suunniteltu seuraavan ominaisuuden ja sen vaatiumksen pohjalta:
+Testi on suunniteltu seuraavan ominaisuuden ja sen vaatimuksen pohjalta:
 
 * [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen)
 * Vaatimus TO006 - Kun arviointi on tehty, siitä tulee kirjaus järjestelmään.
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+Opinnäytetyökohtainen arvioinsivusto pitää olla luotu.
 
 ### Testiaskeleet (Test Steps)
 
-
-Askel ja odotettu tulos
-
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+| Askel | Mitä tehdään  | Odotettu tulos  |
+|:--|:--|:--|
+| 1. | Kirjaudutaan opiskelijan omalle sivustolle | Kirjaudutaan ko sivustolle |
+| 2. | Klikataan opiskelijan itsearviointisivustolla kohtaa "jätä arvio työstä" | Sivusto siirtyy arvioinnin antoon ([Prototyyppi](https://www.fluidui.com/editor/live/preview/p_DvBxMHOwwolTp9RUhwiI8aT9ZeaxeeUr.1487256564264)) |
+| 3. | Jätetään arvio työstä | Arviointisivusto ilmoittaa, että arviointi on nyt jätetty |
+| 4. | Kirjaudutaan ulos opiskelijan sivustolta | Kirjaudutaan ulos |
+| 5. | Kirjaudutaan 1. tai 2. ohjaajan sivustolle | Kirjaudutaan ko sivustolle |
+| 6. | Klikataan opinnäytetyön nimeä | Siirrytään ko opinnäytetyön sivustolle |
+| 7. | Tarkistetaan, onko opiskelijan kohdalla merkintä | Merkintä löytyy |
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Sama testi voidaan tehdä kenen tahansa opinnäytetyön arvioijan kohdalla.
 
 ### Testin lopputilanne (End-State)
 
