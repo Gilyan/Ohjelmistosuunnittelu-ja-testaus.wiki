@@ -33,9 +33,13 @@ Opinnäytetyökohtainen arvioinsivusto pitää olla luotu.
 | 2. | Klikataan opiskelijan itsearviointisivustolla kohtaa "jätä arvio työstä" | Sivusto siirtyy arvioinnin antoon ([Prototyyppi](https://www.fluidui.com/editor/live/preview/p_DvBxMHOwwolTp9RUhwiI8aT9ZeaxeeUr.1487256564264)) |
 | 3. | Jätetään arvio työstä | Arviointisivusto ilmoittaa, että arviointi on nyt jätetty |
 | 4. | Kirjaudutaan ulos opiskelijan sivustolta | Kirjaudutaan ulos |
-| 5. | Kirjaudutaan 1. tai 2. ohjaajan sivustolle | Kirjaudutaan ko sivustolle |
+| 5. | Kirjaudutaan 1. ohjaajan sivustolle | Kirjaudutaan ko sivustolle |
 | 6. | Klikataan opinnäytetyön nimeä | Siirrytään ko opinnäytetyön sivustolle |
-| 7. | Tarkistetaan, onko opiskelijan kohdalla merkintä | Merkintä löytyy |
+| 7. | Tarkistetaan, onko opiskelijan kohdalla merkintä | Merkintä löytyy tai ei löydy |
+| 8. | Kirjaudutaan ulos 1. ohjaajan sivustolta | Kirjaudutaan ulos |
+| 9. | Kirjaudutaan 2. ohjaajan sivustolle | Kirjaudutaan ko sivustolle |
+| 10. | Klikataan opinnäytetyön nimeä | Siirrytään ko opinnäytetyön sivustolle |
+| 11. | Tarkistetaan, onko opiskelijan kohdalla merkintä | Merkintä löytyy tai ei löydy |
  
 ### Huomioitava testin aikana
 
@@ -47,5 +51,5 @@ Jätetystä arvioinnista löytyy tieto kummankin ohjaajan sivustolta.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: Merkintä löytyy.
-* FAIL: Merkintää ei löydy.
+* PASS: Merkintä löytyy kummankin ohjaajan sivulta.
+* FAIL: Merkintää ei löydy, tai löytyy vain toisen ohjaajan sivulta.
