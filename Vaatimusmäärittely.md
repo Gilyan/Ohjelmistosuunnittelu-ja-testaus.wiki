@@ -92,7 +92,7 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus |
-|:-:|:--|
+| :-: | :-- |
 | TO001 | Kun tietoja lisätään, niistä tulee näytölle kuittaus | 
 | TO002 | Kun tietoja muokataan, niistä tulee näytölle kuittaus | 
 | TO003 | Järjestelmän pitää pystyä hakemaan opiskelijanumeron perusteella opiskelijan tiedot | 
@@ -107,7 +107,7 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 | Id | Vaatimuksen kuvaus | 
-|:-:|:--|:--|
+| :-: | :-- | :-- |
 | ET001 | Toimii kaikilla yleisimmillä selaimilla ([käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)) | 
 | ET002 | Kielivaihtoehtoina suomi, englanti, ruotsi | 
 | ET003 | Toimii vähintään 200 yhtäaikaisen käyttäjän käyttäessä ohjelmaa | 
