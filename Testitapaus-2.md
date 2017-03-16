@@ -43,8 +43,9 @@ Opinnäytetyökohtainen arvioinsivusto pitää olla luotu.
 
 ### Testin lopputilanne (End-State)
 
+Jätetystä arvioinnista löytyy tieto kummankin ohjaajan sivustolta.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Merkintä löytyy.
+* FAIL: Merkintää ei löydy.
