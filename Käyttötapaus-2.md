@@ -1,8 +1,8 @@
 ## Opiskelijan itsearviointi
 
-Opiskelija [Tiina Tunnollinen](Profiili 1) käy jättämässä oman arvionsa työstään arviointipalveluun.
+Opiskelija [Tiina Tunnollinen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Profiili-1) käy jättämässä oman arvionsa työstään arviointipalveluun.
 
-###Laatija
+### Laatija
 
 * minä
 * 3.2.2017 / 0.1
@@ -12,7 +12,7 @@ Opiskelija [Tiina Tunnollinen](Profiili 1) käy jättämässä oman arvionsa ty�
 
 | Rooli | Kuka | Oikeudet |
 |:--|:--|:--|
-| rooli 1 | [opiskelija](Profiili 1) | Luku- ja kirjoitusoikeudet |
+| rooli 1 | [opiskelija](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Profiili-1) | Luku- ja kirjoitusoikeudet |
 
 ### Esitiedot/ehdot	
 
