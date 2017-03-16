@@ -5,6 +5,7 @@ Arviointisivuston tulee laskea keskiarvo kaikkien jätettyjen arvioiden perustee
 ### Ominaisuuteen liittyvä käyttöliittymänäkymä
 
 Tässä on käyttöliittymänäkymä opiskelijan itsearviointisivustosta. Muiden arvioijien sivusto olisi samanlainen.
+
 ![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/K%C3%A4ytt%C3%B6liitym%C3%A4n%C3%A4kym%C3%A41.JPG)
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
