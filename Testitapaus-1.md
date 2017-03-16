@@ -16,9 +16,9 @@ Testataan, antaako opinnäytetyön arviointisivusto luotettavan arvosanan annett
 
 ### Lähde testille
 
-[Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen)
+Keskiarvon laskeminen on koko sivuston tarkoitus.
 
-* vaatimus,ominaisuus,
+[Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen)
 
 ### Alkutilanne (Pre-state): 
 
