@@ -1,6 +1,6 @@
 ## Opinnäytetyön lisääminen arviointityökaluun
 
-Opinnäytetyön 1. ohjaajaksi on määrätty [Olavi Opettaja](Profiili 4). Olavi lisää uuden opinnäytetyön arviointityökaluun.
+Opinnäytetyön 1. ohjaajaksi on määrätty [Olavi Opettaja](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Profiili-4). Olavi lisää uuden opinnäytetyön arviointityökaluun.
 
 ###Laatija
 
