@@ -16,7 +16,7 @@ Kun kukin arvioija käy jättämättä oman arvionsa opinnäytetyöstä, kyseise
 
 ### Lähde testille
 
-Testi on suunniteltu seuraavan ominaisuuden pohjalta:
+Testi on suunniteltu seuraavan ominaisuuden ja sen vaatiumksen pohjalta:
 
 * [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen)
 * Vaatimus TO006 - Kun arviointi on tehty, siitä tulee kirjaus järjestelmään.
