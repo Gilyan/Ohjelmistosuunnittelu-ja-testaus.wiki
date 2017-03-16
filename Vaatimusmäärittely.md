@@ -146,9 +146,9 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 
 ## Testitapaukset
 
-| Testi  | Testin lähde  | Kuka vastaa  |
+| Testi  | Testin kuvaus  | Testin lähde  |
 |:--|:--|:--|
-| [Testitapaus 1](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-1)  | Use Case 1 |  |
+| [Testitapaus 1](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-1)  | Antaako sivusto luotettavan keskiarvon | [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen) |
 | [Testitapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-2)  | Use Case 2 |  |
 | [Testitapaus 3](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-3)  | Use Case 3 |  |
 | [Testitapaus 4](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-4)  | Use Case 4 |  |
