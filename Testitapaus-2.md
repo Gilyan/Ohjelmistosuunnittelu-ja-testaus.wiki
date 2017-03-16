@@ -19,10 +19,7 @@ Kun kukin arvioija käy jättämättä oman arvionsa opinnäytetyöstä, kyseise
 Testi on suunniteltu seuraavan ominaisuuden pohjalta:
 
 * [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen)
-
-Ominaisuuteen liittyvä vaatimus:
-
-* TO006 - Kun arviointi on tehty, siitä tulee kirjaus järjestelmään.
+* Vaatimus TO006 - Kun arviointi on tehty, siitä tulee kirjaus järjestelmään.
 
 ### Alkutilanne (Pre-state): 
 
