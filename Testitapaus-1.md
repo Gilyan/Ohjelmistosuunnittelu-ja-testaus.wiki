@@ -1,6 +1,6 @@
 # Antaako sivusto luotettavan keskiarvon
 
-### Testitapaus ID  : TT001
+### Testitapaus ID  : TC001
 
   * Testitapauksen suunnittelija: Minttu
   * Testitapauksen hyväksyjä: Minttu
