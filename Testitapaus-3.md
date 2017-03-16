@@ -20,31 +20,33 @@ Jos joku kohta jää arvioimatta, siitä tulee huomautus ja arvioinnissa ei voi 
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
+Keskiarvon laskeminen on koko sivuston päätarkoitus. Tämän perusteella on tehty seuraava ominaisuuskuvaus:
 
-* vaatimus,ominaisuus,
+* [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen)
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+Opinnäytetyökohtainen arvioinsivusto pitää olla luotu.
 
 ### Testiaskeleet (Test Steps)
 
+| Askel | Mitä tehdään  | Odotettu tulos  |
+|:--|:--|:--|
+| 1. | Klikataan arviointisivustolla kohtaa "jätä arvio työstä" | Sivusto siirtyy arvioinnin antoon ([Prototyyppi](https://www.fluidui.com/editor/live/preview/p_DvBxMHOwwolTp9RUhwiI8aT9ZeaxeeUr.1487256564264)) |
+| 2. | Jokaiseen kohtaan jätetään arvio |  |
+| 3. | Klikataan tallenna | Arviointisivusto ilmoittaa, että arviointi on nyt jätetty |
 
-Askel ja odotettu tulos
+Vaihtoehtoinen työnkulku
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+| Askel | Mitä tehdään  | Odotettu tulos  |
+|:--|:--|:--|
+| 2. | Joku kohta jää arvioimatta |  |
+| 5. | Klikataan "seuraava" tai "tallenna" | Sivusto antaa virheilmoituksen eikä päästä eteenpäin |
+
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Sama testi tulee voida tehdä jokaisen arvioijan arviointisivustolla.
 
 ### Testin lopputilanne (End-State)
 
