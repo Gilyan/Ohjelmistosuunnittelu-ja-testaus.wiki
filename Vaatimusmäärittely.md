@@ -77,9 +77,9 @@ Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti
 
 ![](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/blob/master/use_case_diagram.jpg)
 
-[Opinnäytetyön lisääminen arviointityökaluun](Käyttötapaus 1)
+[Opinnäytetyön lisääminen arviointityökaluun](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1)
 
-[Opiskelijan itsearviointi](Käyttötapaus 2) 
+[Opiskelijan itsearviointi](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2) 
 
 ## Swim Lane- ja sekvenssikaaviot
 
