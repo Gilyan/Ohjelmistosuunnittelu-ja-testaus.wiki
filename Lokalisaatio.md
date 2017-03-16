@@ -15,10 +15,9 @@ Arviointisivusto on oletuksena suomenkielinen. Arviointisivuston kielen voi halu
 
 TÄNNE SISÄLTÖÄ
 
-| Testi  | Testin lähde  | Kuka vastaa  |
-|:--|:--|:--|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1 |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
+| Testi  | Testin lähde |
+|:--|:--|
+| [Lokalisaation vaihtaminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-4)  | [Lokalisaatio](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Lokalisaatio), vaatimus ET002 | 
 
 ###  Aikataulu
 
