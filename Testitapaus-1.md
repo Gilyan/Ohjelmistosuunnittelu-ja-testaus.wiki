@@ -26,13 +26,14 @@ Opinnäytetyökohtainen arvioinsivusto pitää olla luotu.
 
 ### Testiaskeleet (Test Steps)
 
-
-Askel ja odotettu tulos
-
 | Askel | Mitä tehdään  | Odotettu tulos  |
 |:--|:--|:--|
-| 1. | juttuja tehdään | juttuja tapahtuu |
+| 1. | Klikataan opiskelijan itsearviointisivustolla kohtaa "jätä arvio työstä" | sivusto siirtyy arvioinnin antoon ( [Prototyyppi](https://www.fluidui.com/editor/live/preview/p_DvBxMHOwwolTp9RUhwiI8aT9ZeaxeeUr.1487256564264) ) |
 | 2. | dfg | dfg |
+| 3. | dfg | dfg |
+| 4. | dfg | dfg |
+| 5. | dfg | dfg |
+| 6. | dfg | dfg |
  
 ### Huomioitava testin aikana
 
