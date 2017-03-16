@@ -42,8 +42,7 @@ Vaihtoehtoinen työnkulku
 |:--|:--|:--|
 | 2. | Joku kohta jää arvioimatta |  |
 | 3. | Klikataan "seuraava" tai "tallenna" | Sivusto antaa virheilmoituksen eikä päästä eteenpäin |
-| 3. | Arvioidaan myös puuttunut kohta | Sivusto antaa jatkaa normaaliin tapaan |
-
+| 4. | Arvioidaan myös puuttunut kohta | Sivusto antaa jatkaa normaaliin tapaan |
  
 ### Huomioitava testin aikana
 
