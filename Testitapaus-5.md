@@ -27,34 +27,35 @@ Testi on suunniteltu seuraavan ominaisuuden ja sen vaatimuksen pohjalta:
 
 * [Opinnäytetyökohtainen arviointisivusto](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Opinn%C3%A4ytety%C3%B6kohtainen-arviointisivusto)
 * Vaatimus ET001 - Toimii kaikilla yleisimmillä selaimilla.
-* [Käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+Sivuston tulee olla valmis.
 
 ### Testiaskeleet (Test Steps)
 
-
-Askel ja odotettu tulos
-
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+| Askel | Mitä tehdään  | Odotettu tulos  |
+|:--|:--|:--|
+| 1. | Avataan haluttu selain | Selain aukeaa |
+| 2. | Siirrytään arviointisivustolle | Sivusto aukeaa |
+| 3. | Kirjaudutaan arviointisivustolle | Kirjadutaan sivustolle |
+| 4. | Tarkistetaan sivuston elementtien toimivuus | Linkit/napit toimivat |
+| 5. | Tarkistetaan sivuston ulkonäkö | Ulkonäkö suunnitellun näköinen |
+| 6. | Tarkistetaan sivuston skandinaavisen merkistön toimivuus | ÄÖÅäöå toimii |
+| 7. | Skaalataan ikkunan kokoa | Ikkunan koon muuttaminen toimii, ulkonäkö on edelleen siisti |
+| 8. | Tarkistetaan navigaation toiminta | Navigaatio toimii odotetusti |
+| 9. | Kirjaudutaan ulos arviointisivustolta | Kirjaudutaan ulos |
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Sama testi voidaan tehdä samoin tuloksin jokaisen selaimen kanssa.
+* Myös jokaisen selaimen mobiiliversion tulee toimia.
 
 ### Testin lopputilanne (End-State)
 
+Sivusto toimii samalla tavalla jokaisella selaimella.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Sivusto toimii samalla tavalla jokaisella selaimella.
+* FAIL: Sivusto ei toimi samalla tavalla jokaisella selaimella.
