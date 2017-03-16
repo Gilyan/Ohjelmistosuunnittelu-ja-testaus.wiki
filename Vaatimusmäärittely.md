@@ -45,7 +45,7 @@ Karo Saharinen
 
 ## Vaatimusmäärittelyn toimittaja
 
-minä
+Minttu
 
 ## Asiakastarina ja asiakaspolku
 
