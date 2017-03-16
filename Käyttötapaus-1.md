@@ -2,7 +2,7 @@
 
 Opinnäytetyön 1. ohjaajaksi on määrätty [Olavi Opettaja](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Profiili-4). Olavi lisää uuden opinnäytetyön arviointityökaluun.
 
-###Laatija
+### Laatija
 
 * minä
 * 3.2.2017 / 0.1
