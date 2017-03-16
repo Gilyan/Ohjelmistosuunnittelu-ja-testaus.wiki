@@ -14,10 +14,11 @@ Tässä on käyttöliittymänäkymä opiskelijan itsearviointisivustosta. Muiden
 
 ### Ominaisuuteen liittyvät testitapaukset
 
-| Testi  | Testin lähde  | Kuka vastaa  |
-|:--|:--|:--|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1 |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
+| Testi  | Testin lähde |
+|:--|:--|
+| [Antaako sivusto luotettavan keskiarvon?](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-1) | [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen) |
+| [Tuleeko arvioinnin kirjaamisesta merkintä järjestelmään?](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-2)  | [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen), vaatimus TO006 |  
+| [Puutteellinen arviointi](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-3)  | [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen) |
 
 ###  Aikataulu
 
