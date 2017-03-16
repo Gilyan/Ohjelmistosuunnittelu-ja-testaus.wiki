@@ -50,8 +50,9 @@ Vaihtoehtoinen työnkulku
 
 ### Testin lopputilanne (End-State)
 
+Arvio on saatu onnistuneesti tallennettua järjestelmään.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Jokainen kohta on arvioitu ja arvio onnistuneesti tallennettu
+* FAIL: Jokaista kohtaa ei ole arvioitu
