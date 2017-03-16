@@ -12,7 +12,7 @@ Opinnäytetyön 1. ohjaajaksi on määrätty [Olavi Opettaja](https://github.com
 
 | Rooli | Kuka | Oikeudet |
 |:--|:--|:--|
-| rooli 1 | [1. ohjaaja](Profiili 4) | Kaikki oikeudet |
+| rooli 1 | [1. ohjaaja](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Profiili-4) | Kaikki oikeudet |
 
 ### Esitiedot/ehdot
 
