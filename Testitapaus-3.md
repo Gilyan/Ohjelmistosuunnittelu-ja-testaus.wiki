@@ -41,7 +41,7 @@ Vaihtoehtoinen työnkulku
 | Askel | Mitä tehdään  | Odotettu tulos  |
 |:--|:--|:--|
 | 2. | Joku kohta jää arvioimatta |  |
-| 5. | Klikataan "seuraava" tai "tallenna" | Sivusto antaa virheilmoituksen eikä päästä eteenpäin |
+| 4. | Klikataan "seuraava" tai "tallenna" | Sivusto antaa virheilmoituksen eikä päästä eteenpäin |
 
  
 ### Huomioitava testin aikana
