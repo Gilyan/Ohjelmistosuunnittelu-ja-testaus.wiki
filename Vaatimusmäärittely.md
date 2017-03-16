@@ -57,16 +57,16 @@ Tästä pääset tutustumaan opiskelijan asiakastarinaan sekä opiskelijan palve
 
 Opinnäytetyön arviointisovellusta käyttäisivät pääsääntöisesti 
 * opiskelijat, jotka tekevät opinnäytetyötään
-  * [Profiilikuvaus - Tiina Tunnollinen](Profiili 1) 
-  * [Profiilikuvaus - Lassi Lusmu](Profiili 2)
+  * [Profiilikuvaus - Tiina Tunnollinen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Profiili-1) 
+  * [Profiilikuvaus - Lassi Lusmu](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Profiili-2)
 * vertaisarvioijat, jotka arvioivat opinnäytetyön
-  * [Profiilikuvaus - Wilma Wertaaja](Profiili 6) 
+  * [Profiilikuvaus - Wilma Wertaaja](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Profiili-6) 
 * ohjaajat, jotka ohjaavat opinnäytetyön etenemistä
-  * [Profiilikuvaus - Olavi Opettaja](Profiili 4)
+  * [Profiilikuvaus - Olavi Opettaja](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Profiili-4)
 * toimeksiantajat, jotka ovat tilanneet opinnäytetyön opiskelijalta
-  * [Profiilikuvaus - Tapani Työnantaja](Profiili 3)
+  * [Profiilikuvaus - Tapani Työnantaja](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Profiili-3)
 * epämääräiset henkilöitymät, jotka yrittävät jotenkin tuoda palvelun alas / hyötyä siitä 
-  * [Profiilikuvaus - Harri Huijari](Profiili 5)
+  * [Profiilikuvaus - Harri Huijari](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Profiili-5)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
