@@ -146,13 +146,13 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 
 ## Testitapaukset
 
-| Testi  | Testin kuvaus  | Testin lähde  |
+| Testi  | Testin lähde |
 |:--|:--|:--|
-| [Testitapaus 1](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-1)  | Antaako sivusto luotettavan keskiarvon | [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen) |
-| [Testitapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-2)  | Use Case 2 |  |
-| [Testitapaus 3](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-3)  | Use Case 3 |  |
-| [Testitapaus 4](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-4)  | Use Case 4 |  |
-| [Testitapaus 5](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-5)  | Use Case 5 |  |
+| [Antaako sivusto luotettavan keskiarvon](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-1) | [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen) |
+| [Testitapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-2)  | [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen) |  
+| [Testitapaus 3](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-3)  | [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen) |  
+| [Testitapaus 4](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-4)  | [Lokalisaatio](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Lokalisaatio) |  
+| [Testitapaus 5](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-5)  | [Lokalisaatio](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Lokalisaatio) |  
 
 ## Dokumentit ja lähteet
 
