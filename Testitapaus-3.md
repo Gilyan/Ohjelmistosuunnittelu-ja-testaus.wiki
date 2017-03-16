@@ -1,6 +1,6 @@
 # Puutteellinen arviointi
 
-### Testitapaus ID  : TC002
+### Testitapaus ID  : TC003
 
   * Testitapauksen suunnittelija: Minttu
   * Testitapauksen hyväksyjä: Minttu
