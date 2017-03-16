@@ -1,49 +1,50 @@
-### Testitapaus ID  : TCID1234
+# Lokalisaation vaihtaminen
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+### Testitapaus ID  : TC004
+
+  * Testitapauksen suunnittelija: Minttu
+  * Testitapauksen hyväksyjä: Minttu
+  * Luontipvm : 16.3.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 16.3.2017 - Minttu - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Vaihtuuko arviointisivuston kieli onnistuneesti, kun lokalisaatiota muutetaan.
 
 ### Lähde testille
 
 Minkä pohjalta testi on suunniteltu?
 
-* vaatimus,ominaisuus,
+Testi on suunniteltu seuraavan ominaisuuden ja sen vaatimuksen pohjalta:
+
+* [Lokalisaatio](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Lokalisaatio)
+* Vaatimus ET002 - Kielivaihtoehtoina suomi, englanti, ruotsi
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+Sivustosta pitää olla myös englannin- sekä ruotsinkieliset versiot.
 
 ### Testiaskeleet (Test Steps)
 
-
-Askel ja odotettu tulos
-
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+| Askel | Mitä tehdään  | Odotettu tulos  |
+|:--|:--|:--|
+| 1. | Kirjaudutaan arviointisivustolle | Kirjaudutaan sivustolle |
+| 2. | Vaihdetaan kieliasetusta: SWE | Sivuston kaikki materiaali on nyt ruotsiksi |
+| 3. | Vaihdetaan kieliasetusta: ENG | Sivuston kaikki materiaali on nyt englanniksi |
+| 4. | Vaihdetaan kieliasetusta: FIN | Sivuston kaikki materiaali on nyt suomeksi |
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Skandinaavisen merkistön tulee toimia oikein selaimesta/koneesta/käyttöjärjestelmästä riippumatta.
 
 ### Testin lopputilanne (End-State)
 
+Kieli muuttuu valinnan mukaan.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Kaikki materiaali ja tekstit ovat halutulla kielellä.
+* FAIL: Osa materiaalista tai teksteistä on eri kielellä.
