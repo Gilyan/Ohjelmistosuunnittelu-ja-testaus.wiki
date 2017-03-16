@@ -6,8 +6,8 @@ Kun koulutusvastaava on hyväksynyt opinnäytetyöehdostuksen, työlle määrät
 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Opinnäytetyön lisääminen arviointityökaluun](Käyttötapaus 1)
-* [Opiskelijan itsearviointi](Käyttötapaus 2) 
+* [Opinnäytetyön lisääminen arviointityökaluun](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+* [Opiskelijan itsearviointi](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2) 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
