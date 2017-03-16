@@ -1,22 +1,33 @@
-### Testitapaus ID  : TCID1234
+# Toimivuus eri selaimilla
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+### Testitapaus ID  : TC005
+
+  * Testitapauksen suunnittelija: Minttu
+  * Testitapauksen hyväksyjä: Minttu
+  * Luontipvm : 16.3.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 16.3.2017 - Minttu - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Opinnäytetyön arviointisivuston tulisi toimia yleisimmillä selaimilla:
+
+* Chrome
+* Firefox
+* Microsoft Edge
+* Internet Explorer
+* Safari
+* Opera
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
+Testi on suunniteltu seuraavan ominaisuuden ja sen vaatimuksen pohjalta:
 
-* vaatimus,ominaisuus,
+* [Opinnäytetyökohtainen arviointisivusto](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Opinn%C3%A4ytety%C3%B6kohtainen-arviointisivusto)
+* Vaatimus ET001 - Toimii kaikilla yleisimmillä selaimilla.
+* [Käyttötapaus 2](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/K%C3%A4ytt%C3%B6tapaus-2)
 
 ### Alkutilanne (Pre-state): 
 
