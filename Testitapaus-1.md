@@ -22,21 +22,17 @@ Keskiarvon laskeminen on koko sivuston päätarkoitus. Tämän perusteella on te
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+Opinnäytetyökohtainen arvioinsivusto pitää olla luotu.
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+| Askel | Mitä tehdään  | Odotettu tulos  |
+|:--|:--|:--|
+| 1. | juttuja tehdään | juttuja tapahtuu |
+| 2. | dfg | dfg |
  
 ### Huomioitava testin aikana
 
@@ -49,20 +45,3 @@ Askel ja odotettu tulos
 
 * PASS: 
 * FAIL: 
-
-
-
-
---------------------------------------------
-
-
-
-Kun opinnäytetyö alkaa olemaan valmis 1. ohjaaja merkkaa opinnäytetyön arviointikelpoiseksi arviointityökalussa.
-
-Arviointityökalu lähettää sähköpostilla opinnäytetyön uusimman version sekä profiloidun linkin arviointityökaluun
-* opiskelijalle itselleen
-* työn tilaajalle
-* 1. ohjaajalle
-* 2. ohjaajalle
-* vertaisarvioijalle.
-
