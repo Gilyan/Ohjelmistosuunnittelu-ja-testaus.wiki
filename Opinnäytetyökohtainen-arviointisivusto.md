@@ -28,10 +28,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät testitapaukset
 
-| Testi  | Testin lähde  | Kuka vastaa  |
-|:--|:--|:--|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1 |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
+| Testi  | Testin lähde |
+|:--|:--| 
+| [Toimivuus eri selaimilla](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-5)  | [Opinnäytetyökohtainen arviointisivusto](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Opinn%C3%A4ytety%C3%B6kohtainen-arviointisivusto), vaatimus ET001 |  
 
 
 ###  Aikataulu
