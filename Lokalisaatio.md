@@ -13,8 +13,6 @@ Arviointisivusto on oletuksena suomenkielinen. Arviointisivuston kielen voi halu
 
 ### Ominaisuuteen liittyvät testitapaukset
 
-TÄNNE SISÄLTÖÄ
-
 | Testi  | Testin lähde |
 |:--|:--|
 | [Lokalisaation vaihtaminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Testitapaus-4)  | [Lokalisaatio](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Lokalisaatio), vaatimus ET002 | 
