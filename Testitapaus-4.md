@@ -16,8 +16,6 @@ Vaihtuuko arviointisivuston kieli onnistuneesti, kun lokalisaatiota muutetaan.
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
-
 Testi on suunniteltu seuraavan ominaisuuden ja sen vaatimuksen pohjalta:
 
 * [Lokalisaatio](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Lokalisaatio)
