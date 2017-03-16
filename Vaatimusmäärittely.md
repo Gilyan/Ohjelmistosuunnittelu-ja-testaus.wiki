@@ -139,9 +139,9 @@ Tästä pääset tutustumaan uuden opinnäytetyön lisäämisprosessista tehtyih
 
 | Ominaisuus | Prioriteetti |
 | :-- | :-- | 
-| [Opinnäytetyökohtainen arviointisivusto](Opinnäytetyökohtainen arviointisivusto) | korkea |
-| [Lokalisaatio](Lokalisaatio) | matala |
-| [Keskiarvon laskeminen](Keskiarvon laskeminen) | korkea |
+| [Opinnäytetyökohtainen arviointisivusto](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Opinn%C3%A4ytety%C3%B6kohtainen-arviointisivusto) | korkea |
+| [Lokalisaatio](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Lokalisaatio) | matala |
+| [Keskiarvon laskeminen](https://github.com/Gilyan/Ohjelmistosuunnittelu-ja-testaus/wiki/Keskiarvon-laskeminen) | korkea |
 
 
 ## Testitapaukset
